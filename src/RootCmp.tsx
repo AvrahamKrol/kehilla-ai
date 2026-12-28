@@ -22,7 +22,11 @@ export default function RootCmp() {
 
   return (
     <div className="site-shell" lang={language} dir={direction}>
-      <AppHeader language={language} onLanguageChange={setLanguage} showLanguageSwitch={location.pathname === '/'} />
+      <AppHeader
+        language={language}
+        onLanguageChange={setLanguage}
+        showLanguageSwitch={location.pathname === '/'}
+      />
       <main id="main-content" className="main-content">
         <Routes>
           <Route path="/" element={<HomePage language={language} />} />
