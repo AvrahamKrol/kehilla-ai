@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { announcements } from '../data/announcements'
-import { communityServices } from '../data/services'
+// import { communityServices } from '../data/services'
 import type { SiteLanguage } from '../cmps/AppHeader'
 
 const copy = {
