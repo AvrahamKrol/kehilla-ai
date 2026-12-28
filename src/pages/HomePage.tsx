@@ -168,7 +168,7 @@ export function HomePage({ language }: { language: SiteLanguage }) {
       <section className="home-hero content-width" aria-labelledby="home-title">
         <img
           className="home-hero-image"
-          src="/images/hero-kineret.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-kineret.jpg`}
           alt=""
         />
         <div className="home-hero-shade" aria-hidden="true" />
@@ -221,8 +221,8 @@ export function HomePage({ language }: { language: SiteLanguage }) {
                 <img
                   src={
                     index % 2 === 0
-                      ? '/images/open-book.jpg'
-                      : '/images/community-lecture.jpg'
+                      ? `${import.meta.env.BASE_URL}images/open-book.jpg`
+                      : `${import.meta.env.BASE_URL}images/community-lecture.jpg`
                   }
                   alt={index % 2 === 0 ? text.newsImageAlt : text.eventImageAlt}
                 />
@@ -238,7 +238,7 @@ export function HomePage({ language }: { language: SiteLanguage }) {
           <article className="update-card update-card-note">
             <div className="update-art">
               <img
-                src="/images/memorial-candle.jpg"
+                src={`${import.meta.env.BASE_URL}images/memorial-candle.jpg`}
                 alt={text.memorialImageAlt}
               />
             </div>
@@ -256,7 +256,11 @@ export function HomePage({ language }: { language: SiteLanguage }) {
 
       <section className="home-welcome content-width" id="about">
         <div className="welcome-landscape" aria-hidden="true">
-          <img src="/images/tiberias-landscape.jpg" alt="" />
+          `${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`
+          <img
+            src={`${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`}
+            alt=""
+          />
         </div>
         <div className="welcome-copy">
           <span className="home-section-overline">{text.welcomeOverline}</span>
