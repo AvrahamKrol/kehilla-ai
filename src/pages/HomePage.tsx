@@ -1,70 +1,130 @@
-import { ArrowDownRight, ArrowRight, CalendarDays, Heart, MapPin, UsersRound } from 'lucide-react'
+import {
+  ArrowRight,
+  CalendarDays,
+  Heart,
+  MessageCircle,
+  UsersRound,
+} from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { announcements } from '../data/announcements'
 import { communityServices } from '../data/services'
 
+const shortcuts = [
+  { href: '#updates', title: 'Новости и события', icon: CalendarDays },
+  { href: '/yahrzeit', title: 'Памятные даты', icon: Heart },
+  { href: '#about', title: 'О нашей общине', icon: UsersRound },
+  { href: '/contact', title: 'Связаться с нами', icon: MessageCircle },
+]
+
+const sampleUpdates = [
+  {
+    kind: 'Пример · новость',
+    title: 'Здесь появится новость общины',
+    description: 'Текст будет добавлен после получения и подтверждения информации.',
+    date: 'Дата будет указана после подтверждения',
+  },
+  {
+    kind: 'Пример · событие',
+    title: 'Здесь появится анонс встречи',
+    description: 'Описание, время и место будут опубликованы после согласования.',
+    date: 'Дата будет указана после подтверждения',
+  },
+]
+
 export function HomePage() {
   return (
-    <>
-      <section className="hero content-width">
-        <div className="hero-copy">
-          <span className="eyebrow"><span className="eyebrow-line" />Добро пожаловать</span>
-          <h1>Место, где<br />мы <em>вместе.</em></h1>
-          <p className="hero-description">Сайт общины выходцев из Украины, недавно переехавших в Тверию. Здесь собрана важная информация для нашей повседневной жизни.</p>
-          <Link to="/contact" className="button button-dark">Связаться с общиной <ArrowRight size={16} /></Link>
+    <div className="home-page">
+      <section className="home-hero content-width" aria-labelledby="home-title">
+        <img className="home-hero-image" src="/images/hero-kineret.jpg" alt="" />
+        <div className="home-hero-shade" aria-hidden="true" />
+        <div className="home-hero-copy">
+          <span className="home-overline">Тверия · Израиль</span>
+          <h1 id="home-title">Община в Тверии</h1>
+          <p>Место, где мы рядом, помним важное и делимся новостями.</p>
+          <a className="home-hero-link" href="#about">
+            О нашей общине <ArrowRight size={18} />
+          </a>
         </div>
-        <div className="hero-art" aria-label="Декоративная иллюстрация озера и холмов Тверии" role="img">
-          <div className="sun" />
-          <div className="hill hill-back" />
-          <div className="hill hill-front" />
-          <div className="lake" />
-          <div className="art-caption"><MapPin size={13} /> Тверия, Израиль</div>
-          <span className="art-number">01 / 03</span>
-        </div>
-        <a className="scroll-cue" href="#community"><ArrowDownRight size={15} />Наша община</a>
+        <span className="home-art-caption">Берег Кинерета</span>
       </section>
 
-      <section className="community-section" id="community">
-        <div className="content-width community-grid">
-          <div className="section-kicker">01 <span>О нас</span></div>
-          <div className="community-copy">
-            <h2>Новая глава<br />в <em>Тверии.</em></h2>
-            <p>Мы — небольшая община из Украины, которая недавно обосновалась в Тверии. Официальное название и утверждённое описание общины будут добавлены сюда.</p>
-            <span className="pending-note"><span />Текст ожидает подтверждения общины</span>
-          </div>
-          <div className="community-aside">
-            <div className="aside-icon"><UsersRound size={19} /></div>
-            <span className="aside-label">Община</span>
-            <p>Информация о жизни, встречах и важных датах — в одном месте.</p>
-          </div>
-        </div>
-      </section>
+      <nav className="home-shortcuts content-width" aria-label="Разделы сайта">
+        {shortcuts.map(({ href, title, icon: Icon }) => {
+          const content = <><Icon size={25} strokeWidth={1.7} /><span>{title}</span></>
+          return href.startsWith('/') ? (
+            <Link className="shortcut-card" to={href} key={title}>{content}</Link>
+          ) : (
+            <a className="shortcut-card" href={href} key={title}>{content}</a>
+          )
+        })}
+      </nav>
 
-      <section className="services-section content-width">
-        <div className="section-heading">
-          <div><div className="section-kicker">02 <span>Поддержка</span></div><h2>Чем мы<br /><em>живём.</em></h2></div>
-          <p>Полезная информация и услуги общины появятся здесь после согласования.</p>
+      <section className="home-updates content-width" id="updates">
+        <div className="home-section-title">
+          <span className="home-section-overline">Что нового</span>
+          <h2>Новости и события</h2>
+          <p>Важные сообщения и анонсы общины будут собраны здесь.</p>
         </div>
-        {communityServices.length ? <div className="service-list">{communityServices.map((service) => <article className="service-card" key={service.title}><h3>{service.title}</h3><p>{service.description}</p></article>)}</div> : (
-          <div className="empty-card services-empty"><div className="empty-icon"><Heart size={18} /></div><div><h3>Список услуг готовится</h3><p>Добавим только подтверждённые предложения и расписания.</p></div><span className="tag">ОЖИДАЕТ ИНФОРМАЦИИ</span></div>
-        )}
-      </section>
-
-      <section className="news-section">
-        <div className="content-width">
-          <div className="section-heading news-heading">
-            <div><div className="section-kicker">03 <span>Обновления</span></div><h2>Новости и<br /><em>события.</em></h2></div>
-            <div className="news-intro"><CalendarDays size={20} /><p>Следите за тем, что происходит в общине. Здесь будут опубликованы новости и предстоящие события.</p></div>
-          </div>
-          {announcements.length ? <div className="announcement-list">{announcements.map((item) => <article key={item.title}><span>{item.dateLabel}</span><h3>{item.title}</h3><p>{item.description}</p></article>)}</div> : (
-            <div className="sample-grid">
-              <article className="sample-card"><span className="sample-type">ПРИМЕР · НОВОСТЬ</span><div className="sample-rule" /><h3>Здесь появится важное сообщение</h3><p>Текст новости будет добавлен после получения и подтверждения информации.</p><span className="sample-date">Дата будет указана после подтверждения</span></article>
-              <article className="sample-card sample-card-muted"><span className="sample-type">ПРИМЕР · СОБЫТИЕ</span><div className="sample-rule" /><h3>Здесь появится анонс события</h3><p>Описание, время и место будут опубликованы после согласования.</p><span className="sample-date">Дата будет указана после подтверждения</span></article>
+        <div className="update-cards">
+          {(announcements.length ? announcements.map((item) => ({
+            kind: 'Община', title: item.title, description: item.description, date: item.dateLabel,
+          })) : sampleUpdates).map((item, index) => (
+            <article className="update-card" key={`${item.title}-${index}`}>
+              <div className="update-art">
+                <img
+                  src={index % 2 === 0 ? '/images/open-book.jpg' : '/images/community-lecture.jpg'}
+                  alt={index % 2 === 0
+                    ? 'Страница книги с текстом на иврите, примерное изображение новости'
+                    : 'Историческая фотография учителя с учениками, не фото общины'}
+                />
+              </div>
+              <div className="update-card-copy">
+                <span className="update-label">{item.kind}</span>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+                <span className="update-date">{item.date}</span>
+              </div>
+            </article>
+          ))}
+          <article className="update-card update-card-note">
+            <div className="update-art">
+              <img src="/images/memorial-candle.jpg" alt="Свечи памяти и звезда Давида, иллюстрация памятного раздела" />
             </div>
-          )}
-          <div className="home-links"><Link to="/yahrzeit">Памятные даты <ArrowRight size={15} /></Link><Link to="/contact">Контактная информация <ArrowRight size={15} /></Link></div>
+            <div className="update-card-copy">
+              <span className="update-label">Для участников общины</span>
+              <h3>Памятные даты</h3>
+              <p>Список будет организован по еврейским месяцам после утверждения календарного соглашения.</p>
+              <Link className="update-more" to="/yahrzeit">Перейти к списку <ArrowRight size={15} /></Link>
+            </div>
+          </article>
         </div>
       </section>
-    </>
+
+      <section className="home-welcome content-width" id="about">
+        <div className="welcome-landscape" aria-hidden="true">
+          <img src="/images/tiberias-landscape.jpg" alt="" />
+        </div>
+        <div className="welcome-copy">
+          <span className="home-section-overline">Добро пожаловать</span>
+          <h2>Рады вам!</h2>
+          <p>Мы — небольшая община выходцев из Украины, недавно переехавшая в Тверию. Здесь постепенно появится полезная информация о жизни общины.</p>
+          <span className="welcome-note">Название и описание общины ожидают подтверждения</span>
+        </div>
+        <Link className="welcome-button" to="/contact">Связаться <ArrowRight size={16} /></Link>
+      </section>
+
+      <section className="home-services-note content-width" id="community-info">
+        <span className="home-services-mark"><UsersRound size={19} /></span>
+        <div>
+          <h2>Информация об услугах</h2>
+          {communityServices.length ? (
+            <ul className="home-services-list">
+              {communityServices.map((service) => <li key={service.title}><strong>{service.title}</strong> — {service.description}</li>)}
+            </ul>
+          ) : <p>Список общинных услуг и расписаний появится после согласования.</p>}
+        </div>
+        {!communityServices.length && <span className="home-pending-label">ОЖИДАЕТ ПОДТВЕРЖДЕНИЯ</span>}
+      </section>
+    </div>
   )
 }

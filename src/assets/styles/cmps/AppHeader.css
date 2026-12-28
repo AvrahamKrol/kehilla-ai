@@ -37,12 +37,13 @@
 }
 
 .nav-link {
-  font-size: 15px;
+  font-size: 1rem;
   color: #77766d;
   height: 100%;
   display: flex;
   align-items: center;
   position: relative;
+  padding-block-end: .5rem;
 }
 
 .nav-link:hover,
@@ -53,11 +54,10 @@
 .nav-link.active::after {
   content: '';
   height: 2px;
-  width: 18px;
+  width: 100%;
   background: #bc8a62;
   position: absolute;
   bottom: 0;
-  left: calc(50% - 9px);
 }
 
 .mobile-menu {
