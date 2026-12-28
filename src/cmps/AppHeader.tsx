@@ -91,6 +91,18 @@ export function AppHeader({
               {label}
             </NavLink>
           ))}
+          {showLanguageSwitch && (
+            <button
+              className="language-switch desktop-language-switch"
+              type="button"
+              onClick={() => onLanguageChange(isHebrew ? 'ru' : 'he')}
+              aria-label={isHebrew ? 'מעבר לרוסית' : 'Переключить язык на иврит'}
+              title={isHebrew ? 'Русский' : 'עברית'}
+            >
+              <Languages size={18} strokeWidth={1.8} />
+              <span>{isHebrew ? 'RU' : 'HE'}</span>
+            </button>
+          )}
         </nav>
         <details className="mobile-menu" ref={mobileMenuRef}>
           <summary aria-label={isHebrew ? 'פתיחת התפריט' : 'Открыть меню'}>
