@@ -256,7 +256,7 @@ export function HomePage({ language }: { language: SiteLanguage }) {
 
       <section className="home-welcome content-width" id="about">
         <div className="welcome-landscape" aria-hidden="true">
-          `${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`
+          {`${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`}
           <img
             src={`${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`}
             alt=""
