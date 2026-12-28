@@ -4,7 +4,7 @@ Read this file and the product, architecture, and glossary documents when resumi
 
 ## Current state
 
-The project has a small React, Vite, TypeScript, and Tailwind frontend with Home, Yahrzeit, and Contact routes. The prototype uses Russian and left-to-right layout. Read `.doc/product.md` and `.doc/architecture.md` as the current product and implementation decisions; older uncertainties below have been resolved there.
+The project has a small React, Vite, TypeScript, and Tailwind frontend with Home, Yahrzeit, and Contact routes. Russian is the default. Home also supports Hebrew with right-to-left layout; Yahrzeit and Contact remain Russian. Read `.doc/product.md` and `.doc/architecture.md` as the current product and implementation decisions; older uncertainties below have been resolved there.
 
 The UI intentionally uses clear placeholders for the official community name and description, services, announcements, Yahrzeit data, and contact details. Do not invent real community information. The Yahrzeit page demonstrates a month-grouped list structure without supplying month names, dates, or memorial entries.
 

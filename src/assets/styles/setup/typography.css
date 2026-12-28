@@ -1,3 +1,7 @@
 h1, h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -.035em; }
 
 h1 em, h2 em { font-weight: 500; color: #a57b5a; }
+
+html[lang='he'] { font-family: var(--font-hebrew-sans); }
+
+html[lang='he'] h1, html[lang='he'] h2, html[lang='he'] h3 { font-family: var(--font-hebrew-serif); }

@@ -91,7 +91,7 @@ This is a proposal, not an implementation. `data/` holds typed prototype content
 
 - Use semantic landmarks, keyboard-accessible navigation, clear focus indicators, and sufficient contrast.
 - Design for narrow phone widths first, then expand for desktop.
-- Set document language to Russian (`ru`) and use left-to-right direction in the initial version. Keep layout styles compatible with a future RTL language addition.
+- Use Russian (`ru`) and left-to-right direction by default. The Home page can switch to Hebrew (`he`) and right-to-left; other routes remain Russian.
 
 ## Deferred decisions
 

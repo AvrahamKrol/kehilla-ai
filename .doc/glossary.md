@@ -9,5 +9,5 @@
 | Service | A community offering that the community confirms for publication, including its wording and any schedule. |
 | Announcement | A news item or event notice for community members. Dates and details must come from an approved source. |
 | Placeholder | Clearly marked temporary content used where real community information has not yet been supplied. It must not look like a real name, date, address, or contact method. |
-| RTL | Right-to-left text and layout direction, used by languages such as Hebrew. Russian is the first-version language, so the initial interface is left-to-right. |
+| RTL | Right-to-left text and layout direction, used by Hebrew on the Home page. Russian remains the default left-to-right language. |
 | Prototype | The first visual version used to review page structure and design before final content and operational requirements are settled. |

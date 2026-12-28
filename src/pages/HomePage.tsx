@@ -8,74 +8,223 @@ import {
 import { Link } from 'react-router-dom'
 import { announcements } from '../data/announcements'
 import { communityServices } from '../data/services'
+import type { SiteLanguage } from '../cmps/AppHeader'
 
-const shortcuts = [
-  { href: '#updates', title: 'Новости и события', icon: CalendarDays },
-  { href: '/yahrzeit', title: 'Памятные даты', icon: Heart },
-  { href: '#about', title: 'О нашей общине', icon: UsersRound },
-  { href: '/contact', title: 'Связаться с нами', icon: MessageCircle },
-]
-
-const sampleUpdates = [
-  {
-    kind: 'Пример · новость',
-    title: 'Здесь появится новость общины',
-    description: 'Текст будет добавлен после получения и подтверждения информации.',
-    date: 'Дата будет указана после подтверждения',
+const copy = {
+  ru: {
+    shortcutsLabel: 'Разделы сайта',
+    shortcuts: [
+      'Новости и события',
+      'Памятные даты',
+      'О нашей общине',
+      'Связаться с нами',
+    ],
+    heroOverline: 'Тверия · Израиль',
+    heroTitle: 'Община в Тверии',
+    heroDescription: 'Место, где мы рядом, помним важное и делимся новостями.',
+    aboutLink: 'О нашей общине',
+    heroImageCaption: 'Берег Кинерета',
+    updateOverline: 'Что нового',
+    updateTitle: 'Новости и события',
+    updateIntro: 'Важные сообщения и анонсы общины будут собраны здесь.',
+    sampleUpdates: [
+      {
+        kind: 'Пример · новость',
+        title: 'Здесь появится новость общины',
+        description:
+          'Текст будет добавлен после получения и подтверждения информации.',
+        date: 'Дата будет указана после подтверждения',
+      },
+      {
+        kind: 'Пример · событие',
+        title: 'Здесь появится анонс встречи',
+        description:
+          'Описание, время и место будут опубликованы после согласования.',
+        date: 'Дата будет указана после подтверждения',
+      },
+    ],
+    memorialLabel: 'Для участников общины',
+    memorialTitle: 'Памятные даты',
+    memorialText:
+      'Список будет организован по еврейским месяцам после утверждения календарного соглашения.',
+    memorialLink: 'Перейти к списку',
+    welcomeOverline: 'Добро пожаловать',
+    welcomeTitle: 'Рады вам!',
+    welcomeText:
+      'Мы — небольшая община выходцев из Украины, недавно переехавшая в Тверию. Здесь постепенно появится полезная информация о жизни общины.',
+    pendingName: 'Название и описание общины ожидают подтверждения',
+    contactLink: 'Связаться',
+    servicesTitle: 'Информация об услугах',
+    servicesPending:
+      'Список общинных услуг и расписаний появится после согласования.',
+    pendingLabel: 'ОЖИДАЕТ ПОДТВЕРЖДЕНИЯ',
+    newsImageAlt:
+      'Страница книги с текстом на иврите, примерное изображение новости',
+    eventImageAlt:
+      'Историческая фотография учителя с учениками, не фото общины',
+    memorialImageAlt:
+      'Свечи памяти и звезда Давида, иллюстрация памятного раздела',
   },
-  {
-    kind: 'Пример · событие',
-    title: 'Здесь появится анонс встречи',
-    description: 'Описание, время и место будут опубликованы после согласования.',
-    date: 'Дата будет указана после подтверждения',
+  he: {
+    shortcutsLabel: 'ניווט באתר',
+    shortcuts: [
+      'חדשות ואירועים',
+      'תאריכי זיכרון',
+      'על הקהילה שלנו',
+      'יצירת קשר',
+    ],
+    heroOverline: 'טבריה · ישראל',
+    heroTitle: 'קהילה בטבריה',
+    heroDescription: 'מקום שבו אנחנו קרובים, זוכרים את החשוב ומשתפים חדשות.',
+    aboutLink: 'על הקהילה שלנו',
+    heroImageCaption: 'חוף הכנרת',
+    updateOverline: 'מה חדש',
+    updateTitle: 'חדשות ואירועים',
+    updateIntro: 'הודעות חשובות ועדכונים על אירועים קהילתיים יופיעו כאן.',
+    sampleUpdates: [
+      {
+        kind: 'דוגמה · חדשות',
+        title: 'כאן תופיע הודעה מהקהילה',
+        description: 'הטקסט יתווסף לאחר קבלת המידע ואישורו.',
+        date: 'התאריך יפורסם לאחר אישור',
+      },
+      {
+        kind: 'דוגמה · אירוע',
+        title: 'כאן יופיע עדכון על מפגש',
+        description: 'הפרטים, השעה והמקום יפורסמו לאחר אישור.',
+        date: 'התאריך יפורסם לאחר אישור',
+      },
+    ],
+    memorialLabel: 'לחברי הקהילה',
+    memorialTitle: 'תאריכי זיכרון',
+    memorialText: 'הרשימה תחולק לפי חודשי הלוח העברי לאחר אישור שיטת הלוח.',
+    memorialLink: 'לרשימה המלאה',
+    welcomeOverline: 'ברוכים הבאים',
+    welcomeTitle: 'שמחים שבאתם!',
+    welcomeText:
+      'אנחנו קהילה קטנה שמקורה באוקראינה ולאחרונה עברה לטבריה. כאן יופיע בהדרגה מידע שימושי על חיי הקהילה.',
+    pendingName: 'השם והתיאור הרשמיים ממתינים לאישור',
+    contactLink: 'יצירת קשר',
+    servicesTitle: 'מידע על שירותי הקהילה',
+    servicesPending: 'רשימת השירותים ולוחות הזמנים של הקהילה תופיע לאחר אישור.',
+    pendingLabel: 'ממתין לאישור',
+    newsImageAlt: 'עמוד ספר עם טקסט בעברית, תמונת דוגמה לחדשות',
+    eventImageAlt: 'צילום היסטורי של מורה ותלמידים, לא צילום של הקהילה',
+    memorialImageAlt: 'נרות זיכרון ומגן דוד, תמונה להמחשה',
   },
-]
+} satisfies Record<
+  SiteLanguage,
+  {
+    shortcutsLabel: string
+    shortcuts: string[]
+    heroOverline: string
+    heroTitle: string
+    heroDescription: string
+    aboutLink: string
+    heroImageCaption: string
+    updateOverline: string
+    updateTitle: string
+    updateIntro: string
+    sampleUpdates: {
+      kind: string
+      title: string
+      description: string
+      date: string
+    }[]
+    memorialLabel: string
+    memorialTitle: string
+    memorialText: string
+    memorialLink: string
+    welcomeOverline: string
+    welcomeTitle: string
+    welcomeText: string
+    pendingName: string
+    contactLink: string
+    servicesTitle: string
+    servicesPending: string
+    pendingLabel: string
+    newsImageAlt: string
+    eventImageAlt: string
+    memorialImageAlt: string
+  }
+>
 
-export function HomePage() {
+const shortcutIcons = [CalendarDays, Heart, UsersRound, MessageCircle]
+
+export function HomePage({ language }: { language: SiteLanguage }) {
+  const text = copy[language]
+  const updates =
+    language === 'ru' && announcements.length
+      ? announcements.map((item) => ({
+          kind: 'Община',
+          title: item.title,
+          description: item.description,
+          date: item.dateLabel,
+        }))
+      : text.sampleUpdates
+
   return (
     <div className="home-page">
       <section className="home-hero content-width" aria-labelledby="home-title">
-        <img className="home-hero-image" src="/images/hero-kineret.jpg" alt="" />
+        <img
+          className="home-hero-image"
+          src="/images/hero-kineret.jpg"
+          alt=""
+        />
         <div className="home-hero-shade" aria-hidden="true" />
         <div className="home-hero-copy">
-          <span className="home-overline">Тверия · Израиль</span>
-          <h1 id="home-title">Община в Тверии</h1>
-          <p>Место, где мы рядом, помним важное и делимся новостями.</p>
+          <span className="home-overline">{text.heroOverline}</span>
+          <h1 id="home-title">{text.heroTitle}</h1>
+          <p>{text.heroDescription}</p>
           <a className="home-hero-link" href="#about">
-            О нашей общине <ArrowRight size={18} />
+            {text.aboutLink} <ArrowRight size={18} />
           </a>
         </div>
-        <span className="home-art-caption">Берег Кинерета</span>
+        <span className="home-art-caption">{text.heroImageCaption}</span>
       </section>
 
-      <nav className="home-shortcuts content-width" aria-label="Разделы сайта">
-        {shortcuts.map(({ href, title, icon: Icon }) => {
-          const content = <><Icon size={25} strokeWidth={1.7} /><span>{title}</span></>
+      <nav
+        className="home-shortcuts content-width"
+        aria-label={text.shortcutsLabel}
+      >
+        {text.shortcuts.map((title, index) => {
+          const Icon = shortcutIcons[index]
+          const href = ['#updates', '/yahrzeit', '#about', '/contact'][index]
+          const content = (
+            <>
+              <Icon size={25} strokeWidth={1.7} />
+              <span>{title}</span>
+            </>
+          )
           return href.startsWith('/') ? (
-            <Link className="shortcut-card" to={href} key={title}>{content}</Link>
+            <Link className="shortcut-card" to={href} key={title}>
+              {content}
+            </Link>
           ) : (
-            <a className="shortcut-card" href={href} key={title}>{content}</a>
+            <a className="shortcut-card" href={href} key={title}>
+              {content}
+            </a>
           )
         })}
       </nav>
 
       <section className="home-updates content-width" id="updates">
         <div className="home-section-title">
-          <span className="home-section-overline">Что нового</span>
-          <h2>Новости и события</h2>
-          <p>Важные сообщения и анонсы общины будут собраны здесь.</p>
+          <span className="home-section-overline">{text.updateOverline}</span>
+          <h2>{text.updateTitle}</h2>
+          <p>{text.updateIntro}</p>
         </div>
         <div className="update-cards">
-          {(announcements.length ? announcements.map((item) => ({
-            kind: 'Община', title: item.title, description: item.description, date: item.dateLabel,
-          })) : sampleUpdates).map((item, index) => (
+          {updates.map((item, index) => (
             <article className="update-card" key={`${item.title}-${index}`}>
               <div className="update-art">
                 <img
-                  src={index % 2 === 0 ? '/images/open-book.jpg' : '/images/community-lecture.jpg'}
-                  alt={index % 2 === 0
-                    ? 'Страница книги с текстом на иврите, примерное изображение новости'
-                    : 'Историческая фотография учителя с учениками, не фото общины'}
+                  src={
+                    index % 2 === 0
+                      ? '/images/open-book.jpg'
+                      : '/images/community-lecture.jpg'
+                  }
+                  alt={index % 2 === 0 ? text.newsImageAlt : text.eventImageAlt}
                 />
               </div>
               <div className="update-card-copy">
@@ -88,13 +237,18 @@ export function HomePage() {
           ))}
           <article className="update-card update-card-note">
             <div className="update-art">
-              <img src="/images/memorial-candle.jpg" alt="Свечи памяти и звезда Давида, иллюстрация памятного раздела" />
+              <img
+                src="/images/memorial-candle.jpg"
+                alt={text.memorialImageAlt}
+              />
             </div>
             <div className="update-card-copy">
-              <span className="update-label">Для участников общины</span>
-              <h3>Памятные даты</h3>
-              <p>Список будет организован по еврейским месяцам после утверждения календарного соглашения.</p>
-              <Link className="update-more" to="/yahrzeit">Перейти к списку <ArrowRight size={15} /></Link>
+              <span className="update-label">{text.memorialLabel}</span>
+              <h3>{text.memorialTitle}</h3>
+              <p>{text.memorialText}</p>
+              <Link className="update-more" to="/yahrzeit">
+                {text.memorialLink} <ArrowRight size={15} />
+              </Link>
             </div>
           </article>
         </div>
@@ -105,26 +259,28 @@ export function HomePage() {
           <img src="/images/tiberias-landscape.jpg" alt="" />
         </div>
         <div className="welcome-copy">
-          <span className="home-section-overline">Добро пожаловать</span>
-          <h2>Рады вам!</h2>
-          <p>Мы — небольшая община выходцев из Украины, недавно переехавшая в Тверию. Здесь постепенно появится полезная информация о жизни общины.</p>
-          <span className="welcome-note">Название и описание общины ожидают подтверждения</span>
+          <span className="home-section-overline">{text.welcomeOverline}</span>
+          <h2>{text.welcomeTitle}</h2>
+          <p>{text.welcomeText}</p>
+          <span className="welcome-note">{text.pendingName}</span>
         </div>
-        <Link className="welcome-button" to="/contact">Связаться <ArrowRight size={16} /></Link>
+        <Link className="welcome-button" to="/contact">
+          {text.contactLink} <ArrowRight size={16} />
+        </Link>
       </section>
 
-      <section className="home-services-note content-width" id="community-info">
+      {/* <section className="home-services-note content-width" id="community-info">
         <span className="home-services-mark"><UsersRound size={19} /></span>
         <div>
-          <h2>Информация об услугах</h2>
-          {communityServices.length ? (
+          <h2>{text.servicesTitle}</h2>
+          {language === 'ru' && communityServices.length ? (
             <ul className="home-services-list">
               {communityServices.map((service) => <li key={service.title}><strong>{service.title}</strong> — {service.description}</li>)}
             </ul>
-          ) : <p>Список общинных услуг и расписаний появится после согласования.</p>}
+          ) : <p>{text.servicesPending}</p>}
         </div>
-        {!communityServices.length && <span className="home-pending-label">ОЖИДАЕТ ПОДТВЕРЖДЕНИЯ</span>}
-      </section>
+        {!(language === 'ru' && communityServices.length) && <span className="home-pending-label">{text.pendingLabel}</span>}
+      </section> */}
     </div>
   )
 }

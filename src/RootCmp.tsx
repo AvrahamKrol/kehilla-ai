@@ -1,23 +1,37 @@
-import { Route, Routes } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { Route, Routes, useLocation } from 'react-router-dom'
 import { AppFooter } from './cmps/AppFooter'
-import { AppHeader } from './cmps/AppHeader'
+import { AppHeader, type SiteLanguage } from './cmps/AppHeader'
 import { ContactPage } from './pages/ContactPage'
 import { HomePage } from './pages/HomePage'
 import { YahrzeitPage } from './pages/YahrzeitPage'
 
 export default function RootCmp() {
+  const location = useLocation()
+  const [language, setLanguage] = useState<SiteLanguage>('ru')
+  const direction = language === 'he' ? 'rtl' : 'ltr'
+
+  useEffect(() => {
+    if (location.pathname !== '/' && language !== 'ru') setLanguage('ru')
+  }, [language, location.pathname])
+
+  useEffect(() => {
+    document.documentElement.lang = language
+    document.documentElement.dir = direction
+  }, [direction, language])
+
   return (
-    <div className="site-shell">
-      <AppHeader />
+    <div className="site-shell" lang={language} dir={direction}>
+      <AppHeader language={language} onLanguageChange={setLanguage} showLanguageSwitch={location.pathname === '/'} />
       <main id="main-content" className="main-content">
         <Routes>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<HomePage language={language} />} />
           <Route path="/yahrzeit" element={<YahrzeitPage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="*" element={<HomePage />} />
+          <Route path="*" element={<HomePage language={language} />} />
         </Routes>
       </main>
-      <AppFooter />
+      <AppFooter language={language} />
     </div>
   )
 }

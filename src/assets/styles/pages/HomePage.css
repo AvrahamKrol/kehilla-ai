@@ -1,5 +1,15 @@
 .home-page {
-  padding-bottom: 64px;
+  padding-bottom: 4rem;
+}
+
+[dir='rtl'] .home-page {
+  font-family: var(--font-hebrew-sans);
+}
+
+[dir='rtl'] .home-page h1,
+[dir='rtl'] .home-page h2,
+[dir='rtl'] .home-page h3 {
+  font-family: var(--font-hebrew-serif);
 }
 
 .home-hero {
@@ -26,11 +36,16 @@
   background: linear-gradient(90deg, #f5f1e6ed 0%, #f5f1e6bd 35%, #f5f1e600 82%);
 }
 
+[dir='rtl'] .home-hero-shade {
+  background: linear-gradient(270deg, #f5f1e6ed 0%, #f5f1e6bd 35%, #f5f1e600 82%);
+}
+
 .home-hero-copy {
   position: relative;
   z-index: 1;
   width: min(580px, 68%);
-  padding: 70px 0 78px 44px;
+  padding-block: 70px 78px;
+  padding-inline: 44px 0;
 }
 
 .home-overline,
@@ -79,7 +94,7 @@
 
 .home-art-caption {
   position: absolute;
-  right: 17px;
+  inset-inline-end: 17px;
   bottom: 13px;
   z-index: 1;
   color: #fff;
@@ -113,7 +128,7 @@
 }
 
 .shortcut-card+.shortcut-card {
-  border-left: 1px solid #d5c6ad;
+  border-inline-start: 1px solid #d5c6ad;
 }
 
 .shortcut-card:hover {
@@ -122,7 +137,7 @@
 }
 
 .home-updates {
-  padding-top: 62px;
+  padding-top: 2rem;
 }
 
 .home-section-title {
@@ -221,20 +236,22 @@
 
 .home-welcome {
   width: 100%;
-  min-height: 220px;
+  min-height: 320px;
   position: relative;
   display: flex;
   align-items: center;
   gap: 28px;
   overflow: hidden;
-  margin-top: 22px;
+  margin-top: 4rem;
   padding: 30px 38px;
   background: #e7edf0;
 }
 
 .welcome-landscape {
   position: absolute;
-  inset: 0 0 0 auto;
+  inset-block: 0;
+  inset-inline-end: 0;
+  inset-inline-start: auto;
   width: 47%;
   overflow: hidden;
   background: #b9c9c5;
@@ -288,7 +305,7 @@
   align-items: center;
   gap: 10px;
   flex: 0 0 auto;
-  margin-left: auto;
+  margin-inline-start: auto;
   padding: 12px 17px;
   border-radius: 30px;
   color: #fff;
@@ -337,14 +354,14 @@
 
 .home-services-list {
   margin: 0;
-  padding-left: 19px;
+  padding-inline-start: 19px;
   color: #6c6d64;
   font-size: 15px;
   line-height: 1.6;
 }
 
 .home-pending-label {
-  margin-left: auto;
+  margin-inline-start: auto;
   padding: 7px 9px;
   color: #866d50;
   border: 1px solid #dfd0bd;
@@ -391,7 +408,7 @@
   }
 
   .shortcut-card:nth-child(3) {
-    border-left: 0;
+    border-inline-start: 0;
     border-top: 1px solid #d5c6ad;
   }
 
@@ -457,7 +474,7 @@
   }
 
   .welcome-button {
-    margin-left: 0;
+    margin-inline-start: 0;
   }
 
   .home-services-note {
@@ -473,6 +490,12 @@
   }
 
   .home-pending-label {
-    margin-left: 54px;
+    margin-inline-start: 54px;
   }
+}
+
+[dir='rtl'] .home-hero-link svg,
+[dir='rtl'] .update-more svg,
+[dir='rtl'] .welcome-button svg {
+  transform: rotate(180deg);
 }
