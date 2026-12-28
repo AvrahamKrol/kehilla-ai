@@ -1,0 +1,19 @@
+.footer-inner { min-height: 70px; display: flex; align-items: center; justify-content: space-between; color: #858277; font-size: 13px; }
+
+.footer-dot { margin: 0 5px; color: #b99272; }
+
+.footer-inner > div { display: flex; gap: 22px; }
+
+.footer-inner a:hover { color: #292822; }
+
+@media (max-width: 760px) {
+  .content-width, .header-inner, .footer-inner { width: min(100% - 38px, 560px); }
+}
+
+@media (max-width: 760px) {
+  .footer-inner { min-height: 78px; flex-wrap: wrap; gap: 10px; padding: 16px 0; }
+}
+
+@media (max-width: 760px) {
+  .footer-inner > div { gap: 16px; }
+}

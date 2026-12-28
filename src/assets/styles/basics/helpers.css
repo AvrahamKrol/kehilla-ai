@@ -1,0 +1,47 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  font-size: 14px;
+  font-weight: 500;
+  min-height: 45px;
+  padding: 0 19px;
+}
+
+.button-dark {
+  color: #fff;
+  background: #31352d;
+  transition: background .2s ease;
+}
+
+.button-dark:hover {
+  background: #535a4d;
+}
+
+.pending-note {
+  font-size: 12px;
+  color: #858175;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pending-note span {
+  width: 6px;
+  height: 6px;
+  background: #c79668;
+  border-radius: 50%;
+}
+
+.aside-icon {
+  color: #a47c5d;
+  margin-bottom: 16px;
+}
+
+.aside-label {
+  color: #969186;
+  font-size: 12px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}

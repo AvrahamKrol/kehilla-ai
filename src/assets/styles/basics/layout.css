@@ -1,0 +1,39 @@
+.site-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.content-width,
+.header-inner,
+.footer-inner {
+  width: min(1120px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.site-header {
+  height: 78px;
+  border-bottom: 1px solid #e8e4dc;
+  background: #f8f6f1;
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-footer {
+  border-top: 1px solid #e5e1d8;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    height: 68px;
+  }
+}

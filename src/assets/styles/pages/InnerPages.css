@@ -1,0 +1,85 @@
+.home-links a, .page-bottom-link a { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; border-bottom: 1px solid #c4b8a8; padding-bottom: 7px; }
+
+.home-links a:hover, .page-bottom-link a:hover { color: #986d4c; }
+
+.page-wrap { padding-top: 26px; padding-bottom: 90px; }
+
+.back-link { display: inline-flex; align-items: center; gap: 8px; color: #8a867c; font-size: 13px; }
+
+.back-link:hover { color: #292822; }
+
+.page-hero { padding: 66px 0 63px; }
+
+.compact-hero h1 { font-size: clamp(55px, 7vw, 76px); line-height: 1.03; margin: 21px 0 15px; }
+
+.page-hero > p { color: #7e7b71; font-size: 16px; line-height: 1.8; max-width: 440px; margin: 0; }
+
+.memorial-section { border-top: 1px solid #e6e1d8; padding-top: 35px; }
+
+.memorial-heading { margin-bottom: 30px; }
+
+.memorial-heading h2 { font-size: 39px; }
+
+.month-card { background: #fbfaf7; border: 1px solid #e5e0d6; }
+
+.month-title { min-height: 67px; padding: 0 22px; display: flex; align-items: center; gap: 12px; color: #a17c5d; border-bottom: 1px solid #ebe7df; }
+
+.month-title h3 { font-family: 'Playfair Display', Georgia, serif; color: #34332d; font-weight: 500; font-size: 17px; margin: 0; }
+
+.month-title > span { margin-left: auto; font-size: 12px; color: #928e82; }
+
+.month-content { display: flex; align-items: center; gap: 14px; padding: 24px 22px; }
+
+.date-mark { display: grid; place-items: center; width: 37px; height: 37px; color: #b38a6b; background: #f3eee6; border-radius: 50%; flex: 0 0 auto; }
+
+.month-content strong { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 16px; }
+
+.month-content p { color: #827f75; font-size: 14px; line-height: 1.7; margin: 6px 0 0; max-width: 570px; }
+
+.notice-box { display: flex; align-items: center; gap: 13px; padding: 17px 19px; margin-top: 15px; background: #f0ede6; }
+
+.notice-symbol { display: grid; place-items: center; border: 1px solid #cdb69e; width: 20px; height: 20px; color: #9a795b; border-radius: 50%; font-family: Georgia, serif; font-style: italic; font-size: 15px; flex: 0 0 auto; }
+
+.notice-box p { color: #79766c; font-size: 13px; line-height: 1.6; margin: 0; }
+
+.page-bottom-link { margin-top: 33px; }
+
+@media (max-width: 760px) {
+  .page-wrap { padding-top: 21px; padding-bottom: 62px; }
+}
+
+@media (max-width: 760px) {
+  .page-hero { padding: 50px 0 43px; }
+}
+
+@media (max-width: 760px) {
+  .compact-hero h1 { font-size: clamp(54px, 14vw, 70px); }
+}
+
+@media (max-width: 760px) {
+  .memorial-section, .contact-section { padding-top: 28px; }
+}
+
+@media (max-width: 760px) {
+  .memorial-heading h2 { font-size: 36px; }
+}
+
+@media (max-width: 760px) {
+  .month-title { padding: 0 15px; gap: 9px; }
+}
+
+@media (max-width: 760px) {
+  .month-title h3 { font-size: 15px; }
+}
+
+@media (max-width: 760px) {
+  .month-content { align-items: flex-start; flex-wrap: wrap; padding: 18px 15px; }
+}
+
+@media (max-width: 760px) {
+  .month-content > div:nth-child(2) { flex: 1; min-width: 180px; }
+}
+
+@media (max-width: 760px) {
+  .month-content .tag { margin-left: 51px; }
+}

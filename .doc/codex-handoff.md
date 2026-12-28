@@ -1,0 +1,15 @@
+# Kehilla AI — Codex Handoff
+
+Read this file and the product, architecture, and glossary documents when resuming work. The project is `/Users/Avraham/PROGRAMMING/pet_projects/kehilla-ai`; do not confuse it with the separate `TaskFlow` project.
+
+## Current state
+
+The project has a small React, Vite, TypeScript, and Tailwind frontend with Home, Yahrzeit, and Contact routes. The prototype uses Russian and left-to-right layout. Read `.doc/product.md` and `.doc/architecture.md` as the current product and implementation decisions; older uncertainties below have been resolved there.
+
+The UI intentionally uses clear placeholders for the official community name and description, services, announcements, Yahrzeit data, and contact details. Do not invent real community information. The Yahrzeit page demonstrates a month-grouped list structure without supplying month names, dates, or memorial entries.
+
+## Next work
+
+- Review the visual prototype with the user and apply their feedback.
+- Add approved community content when supplied.
+- Keep the implementation small; add backend or editing features only after the product requirements call for them.

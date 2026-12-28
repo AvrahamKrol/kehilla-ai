@@ -1,0 +1,31 @@
+.contact-hero { padding-bottom: 52px; }
+
+.contact-section { border-top: 1px solid #e6e1d8; padding-top: 35px; }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 23px; }
+
+.contact-card { min-height: 238px; border: 1px solid #e4dfd5; padding: 25px 27px; background: #fbfaf7; }
+
+.contact-card-accent { background: #f0ede6; }
+
+.contact-icon { color: #a57c5c; margin-bottom: 20px; }
+
+.contact-label { font-size: 12px; text-transform: uppercase; letter-spacing: .13em; color: #898579; }
+
+.contact-card h2 { font-size: 23px; letter-spacing: -.015em; margin: 8px 0; }
+
+.contact-card p { color: #817e74; font-size: 14px; line-height: 1.7; max-width: 330px; margin: 0 0 17px; }
+
+.contact-card .tag { margin-left: 0; }
+
+.contact-note { display: flex; gap: 12px; align-items: center; background: #ece9e1; color: #a17b5d; padding: 17px 19px; margin-top: 15px; }
+
+.contact-note p { color: #77746b; font-size: 13px; line-height: 1.6; margin: 0; }
+
+@media (max-width: 760px) {
+  .sample-grid, .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .contact-card { min-height: 215px; padding: 21px; }
+}
