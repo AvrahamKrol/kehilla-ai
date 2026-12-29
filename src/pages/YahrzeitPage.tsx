@@ -1,7 +1,9 @@
+import { useEffect, useRef } from 'react'
 import { ArrowLeft, ArrowRight, CalendarDays } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import type { SiteLanguage } from '../cmps/AppHeader'
 import { yahrzeitMonths } from '../data/yahrzeit'
+import { getCurrentJewishCalendarPosition } from '../services/jewishCalendar'
 
 const hebrewMonthNames: Record<string, string> = {
   nissan: 'ניסן',
@@ -32,6 +34,7 @@ const copy = {
     sectionTitleSecond: 'месяцам.',
     sectionIntro: 'Выберите месяц, чтобы посмотреть памятные даты и события.',
     days: 'дней',
+    today: 'Сегодня',
     noDescription: '—',
     notice:
       'Здесь собраны календарные заметки по дням месяца. Пустые дни не содержат примечаний в исходном списке.',
@@ -48,6 +51,7 @@ const copy = {
     sectionTitleSecond: 'הלוח.',
     sectionIntro: 'בחרו חודש כדי לראות תאריכים ואירועים.',
     days: 'ימים',
+    today: 'היום',
     noDescription: '—',
     notice: 'הערות לוח השנה מוצגות לפי ימי החודש. ימים ריקים אינם כוללים הערה במקור.',
     contact: 'יצירת קשר עם הקהילה בנוגע לרשימה',
@@ -57,6 +61,25 @@ const copy = {
 export function YahrzeitPage({ language }: { language: SiteLanguage }) {
   const text = copy[language]
   const isHebrew = language === 'he'
+  const currentDate = getCurrentJewishCalendarPosition()
+  const currentDayRef = useRef<HTMLLIElement>(null)
+
+  useEffect(() => {
+    const currentDay = currentDayRef.current
+    if (!currentDay) return
+
+    const frame = window.requestAnimationFrame(() => {
+      const prefersReducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)',
+      ).matches
+      currentDay.scrollIntoView({
+        behavior: prefersReducedMotion ? 'auto' : 'smooth',
+        block: 'center',
+      })
+    })
+
+    return () => window.cancelAnimationFrame(frame)
+  }, [currentDate.day, currentDate.monthKey])
 
   return (
     <div className="page-wrap content-width yahrzeit-page">
@@ -88,7 +111,15 @@ export function YahrzeitPage({ language }: { language: SiteLanguage }) {
         </div>
         <div className="month-list">
           {yahrzeitMonths.map((month) => (
-            <details className="month-card" key={month.key}>
+            <details
+              className={
+                month.key === currentDate.monthKey
+                  ? 'month-card is-current-month'
+                  : 'month-card'
+              }
+              key={month.key}
+              open={month.key === currentDate.monthKey}
+            >
               <summary className="month-title">
                 <CalendarDays size={18} aria-hidden="true" />
                 <h3>{isHebrew ? hebrewMonthNames[month.key] : month.name}</h3>
@@ -98,9 +129,33 @@ export function YahrzeitPage({ language }: { language: SiteLanguage }) {
               </summary>
               <ol className="hebrew-day-list">
                 {month.days.map((dayNote) => (
-                  <li className="hebrew-day-row" key={dayNote.day}>
+                  <li
+                    className={
+                      month.key === currentDate.monthKey &&
+                      dayNote.day === currentDate.day
+                        ? 'hebrew-day-row is-current-day'
+                        : 'hebrew-day-row'
+                    }
+                    key={dayNote.day}
+                    ref={
+                      month.key === currentDate.monthKey &&
+                      dayNote.day === currentDate.day
+                        ? currentDayRef
+                        : undefined
+                    }
+                    aria-current={
+                      month.key === currentDate.monthKey &&
+                      dayNote.day === currentDate.day
+                        ? 'date'
+                        : undefined
+                    }
+                  >
                     <span className="hebrew-day-number">{dayNote.day}</span>
                     <p dir="auto">
+                      {month.key === currentDate.monthKey &&
+                        dayNote.day === currentDate.day && (
+                          <span className="current-day-label">{text.today}</span>
+                        )}
                       {(isHebrew
                         ? dayNote.descriptionHe ?? dayNote.description
                         : dayNote.description) ?? text.noDescription}

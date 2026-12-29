@@ -11,12 +11,54 @@ export type JewishCalendarSummary = {
   parshaLine: string
 }
 
+export type JewishCalendarPosition = {
+  monthKey: string
+  day: number
+}
+
+const monthKeys = [
+  'nissan',
+  'iyar',
+  'sivan',
+  'tamuz',
+  'av',
+  'elul',
+  'tishrei',
+  'cheshvan',
+  'kislev',
+  'teves',
+  'shvat',
+]
+
+function getTiberiasHebrewDate(now: Date) {
+  const tiberias = Location.lookup('Tiberias')!
+  return Zmanim.makeSunsetAwareHDate(tiberias, now, false)
+}
+
+export function getCurrentJewishCalendarPosition(
+  now = new Date(),
+): JewishCalendarPosition {
+  const today = getTiberiasHebrewDate(now)
+  const month = today.getMonth()
+  const monthKey =
+    month === 12
+      ? today.isLeapYear()
+        ? 'adar1'
+        : 'adar'
+      : month === 13
+        ? 'adar2'
+        : monthKeys[month - 1]
+
+  if (!monthKey) throw new Error(`Unsupported Hebrew month: ${month}`)
+
+  return { monthKey, day: today.getDate() }
+}
+
 export function getJewishCalendarSummary(
   language: CalendarLanguage,
   now = new Date(),
 ): JewishCalendarSummary {
-  const tiberias = Location.lookup('Tiberias')!
-  const today = Zmanim.makeSunsetAwareHDate(tiberias, now, false)
+  const today = getTiberiasHebrewDate(now)
   const schedule = getSedra(today.getFullYear(), true).lookup(today)
   const parshaNames = schedule.parsha.map((name) =>
     Locale.gettext(name, language),

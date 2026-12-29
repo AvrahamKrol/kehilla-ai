@@ -76,6 +76,11 @@
   border: 1px solid #e5e0d6;
 }
 
+.month-card.is-current-month {
+  border-color: #c8ad8b;
+  box-shadow: 0 3px 12px #40311a12;
+}
+
 .month-list {
   display: grid;
   gap: 12px;
@@ -143,6 +148,16 @@ summary.month-title:focus-visible {
   gap: 12px;
   padding: 12px 22px;
   border-bottom: 1px solid #ebe7df;
+  scroll-margin-block: 6rem;
+}
+
+.hebrew-day-row.is-current-day {
+  background: #f1eadf;
+}
+
+.hebrew-day-row.is-current-day .hebrew-day-number {
+  color: #fff;
+  background: #315047;
 }
 
 .hebrew-day-row:last-child {
@@ -166,6 +181,13 @@ summary.month-title:focus-visible {
   color: #55574f;
   font-size: 14px;
   line-height: 1.55;
+}
+
+.current-day-label {
+  display: inline-block;
+  margin-inline-end: 8px;
+  color: #315047;
+  font-weight: 700;
 }
 
 .translation-review-label {
