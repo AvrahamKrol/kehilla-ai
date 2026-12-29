@@ -11,7 +11,7 @@
 .content-width,
 .header-inner,
 .footer-inner {
-  width: min(1400px, calc(100% - 64px));
+  width: min(calc(100% - 88px));
   margin-inline: auto;
 }
 

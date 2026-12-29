@@ -25,9 +25,13 @@ export function getJewishCalendarSummary(
   const parshaLabel = language === 'ru' ? 'Недельная глава' : 'פרשת השבוע'
   const holidayLabel = language === 'ru' ? 'Праздничное чтение' : 'קריאת חג'
   const separator = language === 'ru' ? ' и ' : '–'
+  const date =
+    language === 'ru'
+      ? today.render(language).replace(/[.,]/g, '')
+      : today.renderGematriya()
 
   return {
-    date: today.render(language),
+    date: date,
     parshaLine: parshaNames.length
       ? `${parshaLabel}: ${parshaNames.join(separator)}`
       : holidayLabel,
