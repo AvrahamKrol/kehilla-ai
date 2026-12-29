@@ -40,12 +40,46 @@
   background: linear-gradient(270deg, #f5f1e6ed 0%, #f5f1e6bd 35%, #f5f1e600 82%);
 }
 
+[dir='rtl'] .home-hero-image {
+  transform: scaleX(-1);
+}
+
 .home-hero-copy {
   position: relative;
   z-index: 1;
   width: min(580px, 68%);
   padding-block: 70px 78px;
   padding-inline: 44px 0;
+}
+
+.home-calendar-summary {
+  position: absolute;
+  z-index: 2;
+  top: 18px;
+  inset-inline-end: 18px;
+  max-width: min(360px, 45%);
+  padding: 10px 14px;
+  color: #263833;
+  border: 1px solid #ffffffa8;
+  border-radius: 5px;
+  background: #f8f6f1e8;
+  box-shadow: 0 4px 16px #17221d1a;
+  text-align: end;
+  backdrop-filter: blur(8px);
+}
+
+.home-calendar-summary > span {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.home-calendar-summary > p {
+  margin: 3px 0 0;
+  color: #46554e;
+  font-size: 14px;
+  line-height: 1.4;
 }
 
 .home-overline,
@@ -386,6 +420,21 @@
   .home-hero-copy {
     width: 88%;
     padding: 67px 20px 72px;
+  }
+
+  .home-calendar-summary {
+    top: 12px;
+    inset-inline-end: 12px;
+    max-width: min(300px, calc(100% - 24px));
+    padding: 8px 11px;
+  }
+
+  .home-calendar-summary > span {
+    font-size: 14px;
+  }
+
+  .home-calendar-summary > p {
+    font-size: 12px;
   }
 
   .home-hero h1 {

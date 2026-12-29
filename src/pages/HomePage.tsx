@@ -9,6 +9,7 @@ import { Link } from 'react-router-dom'
 import { announcements } from '../data/announcements'
 // import { communityServices } from '../data/services'
 import type { SiteLanguage } from '../cmps/AppHeader'
+import { getJewishCalendarSummary } from '../services/jewishCalendar'
 
 const copy = {
   ru: {
@@ -153,6 +154,7 @@ const shortcutIcons = [CalendarDays, Heart, UsersRound, MessageCircle]
 
 export function HomePage({ language }: { language: SiteLanguage }) {
   const text = copy[language]
+  const calendar = getJewishCalendarSummary(language)
   const updates =
     language === 'ru' && announcements.length
       ? announcements.map((item) => ({
@@ -172,6 +174,10 @@ export function HomePage({ language }: { language: SiteLanguage }) {
           alt=""
         />
         <div className="home-hero-shade" aria-hidden="true" />
+        <div className="home-calendar-summary" aria-live="polite">
+          <span>{calendar.date}</span>
+          <p>{calendar.parshaLine}</p>
+        </div>
         <div className="home-hero-copy">
           <span className="home-overline">{text.heroOverline}</span>
           <h1 id="home-title">{text.heroTitle}</h1>
@@ -256,7 +262,6 @@ export function HomePage({ language }: { language: SiteLanguage }) {
 
       <section className="home-welcome content-width" id="about">
         <div className="welcome-landscape" aria-hidden="true">
-          {`${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`}
           <img
             src={`${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`}
             alt=""

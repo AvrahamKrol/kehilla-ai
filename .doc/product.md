@@ -18,6 +18,8 @@ The first version is a reviewable frontend prototype with three pages:
 - Brief introduction to the community, using a placeholder until the official name and approved description are provided.
 - A concise overview of services, populated only with confirmed information.
 - A news and events area. Use visibly marked sample placeholders until real items and dates are supplied.
+- Show the current Jewish date and weekly parsha in the hero, localized with the selected Home page language.
+- Place the calendar summary at the upper right in Russian and upper left in Hebrew.
 - Clear links to the Yahrzeit and Contact pages.
 
 ### Yahrzeit (memorial dates)

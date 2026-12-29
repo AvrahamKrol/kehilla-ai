@@ -15,6 +15,7 @@
 - TypeScript for component and content types.
 - Tailwind CSS for responsive styling.
 - React Router for the three page routes.
+- `@hebcal/core` for Hebrew date and Israel parsha calculations; `@hebcal/locales` for Russian translations.
 - Static local data for the prototype; no database, authentication, or server API in the first version.
 
 This stack keeps setup light while leaving a straightforward path to add a backend if the Yahrzeit list or news needs member/admin editing later.
@@ -85,6 +86,7 @@ This is a proposal, not an implementation. `data/` holds typed prototype content
 
 - Yahrzeit records should be grouped or sortable by a Jewish month and carry the approved date representation. Do not calculate or convert dates until the community confirms the calendar convention and source.
 - Services, announcements, and contact methods should be typed local data for the prototype.
+- Render the Home page calendar summary with `@hebcal/core`; use the Israel parsha schedule and the active Russian or Hebrew locale.
 - Missing values should be represented by an empty state or a visible placeholder, never fabricated content.
 
 ## Accessibility and responsive behavior
