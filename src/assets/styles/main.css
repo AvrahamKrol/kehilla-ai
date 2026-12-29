@@ -7,6 +7,10 @@
 @import './cmps/AppHeader.css';
 @import './cmps/AppFooter.css';
 @import './pages/HomePage.css';
+@import './cmps/home/HomeHero.css';
+@import './cmps/home/HomeShortcuts.css';
+@import './cmps/home/HomeUpdates.css';
+@import './cmps/home/HomeWelcome.css';
 @import './pages/InnerPages.css';
 @import './pages/ContactPage.css';
 

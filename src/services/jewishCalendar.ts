@@ -1,6 +1,8 @@
 import '@hebcal/locales/ru'
-import { HDate, Locale } from '@hebcal/hdate'
+import { Locale } from '@hebcal/hdate'
+import { Location } from '@hebcal/core/dist/esm/location'
 import { getSedra } from '@hebcal/core/dist/esm/sedra'
+import { Zmanim } from '@hebcal/core/dist/esm/zmanim'
 
 export type CalendarLanguage = 'ru' | 'he'
 
@@ -11,8 +13,10 @@ export type JewishCalendarSummary = {
 
 export function getJewishCalendarSummary(
   language: CalendarLanguage,
-  today = new HDate(),
+  now = new Date(),
 ): JewishCalendarSummary {
+  const tiberias = Location.lookup('Tiberias')!
+  const today = Zmanim.makeSunsetAwareHDate(tiberias, now, false)
   const schedule = getSedra(today.getFullYear(), true).lookup(today)
   const parshaNames = schedule.parsha.map((name) =>
     Locale.gettext(name, language),

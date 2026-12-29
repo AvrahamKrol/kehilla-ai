@@ -1,0 +1,51 @@
+.home-shortcuts {
+  position: relative;
+  width: 100%;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 14px 0;
+  background: #f6ecdc;
+}
+
+.shortcut-card {
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px;
+  color: #273b35;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color .2s ease, background .2s ease;
+}
+
+.shortcut-card+.shortcut-card {
+  border-inline-start: 1px solid #d5c6ad;
+}
+
+.shortcut-card:hover {
+  color: #8d6841;
+  background: #f0e1cb;
+}
+
+@media (max-width: 760px) {
+  .home-shortcuts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 8px 0;
+  }
+  .shortcut-card {
+    min-height: 94px;
+    font-size: 14px;
+  }
+  .shortcut-card:nth-child(3) {
+    border-inline-start: 0;
+    border-top: 1px solid #d5c6ad;
+  }
+  .shortcut-card:nth-child(4) {
+    border-top: 1px solid #d5c6ad;
+  }
+}

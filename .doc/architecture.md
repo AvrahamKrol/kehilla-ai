@@ -86,7 +86,7 @@ This is a proposal, not an implementation. `data/` holds typed prototype content
 
 - Yahrzeit records should be grouped or sortable by a Jewish month and carry the approved date representation. Do not calculate or convert dates until the community confirms the calendar convention and source.
 - Services, announcements, and contact methods should be typed local data for the prototype.
-- Render the Home page calendar summary with `@hebcal/core`; use the Israel parsha schedule and the active Russian or Hebrew locale.
+- Render the Home page calendar summary with `@hebcal/core`; calculate the current date using Tiberias local sunset, use the Israel parsha schedule, and render with the active Russian or Hebrew locale.
 - Missing values should be represented by an empty state or a visible placeholder, never fabricated content.
 
 ## Accessibility and responsive behavior

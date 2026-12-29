@@ -6,7 +6,7 @@ Read this file and the product, architecture, and glossary documents when resumi
 
 The project has a small React, Vite, TypeScript, and Tailwind frontend with Home, Yahrzeit, and Contact routes. Russian is the default. Home also supports Hebrew with right-to-left layout; Yahrzeit and Contact remain Russian. Read `.doc/product.md` and `.doc/architecture.md` as the current product and implementation decisions; older uncertainties below have been resolved there.
 
-The UI intentionally uses clear placeholders for the official community name and description, services, announcements, Yahrzeit data, and contact details. Do not invent real community information. The Yahrzeit page demonstrates a month-grouped list structure without supplying month names, dates, or memorial entries. The Home page calculates and localizes the Jewish date and upcoming parsha with `@hebcal/core` and `@hebcal/locales`.
+The UI intentionally uses clear placeholders for the official community name and description, services, announcements, Yahrzeit data, and contact details. Do not invent real community information. The Yahrzeit page demonstrates a month-grouped list structure without supplying month names, dates, or memorial entries. The Home page calculates the sunset-aware Tiberias Jewish date and Israel parsha schedule with `@hebcal/core`, then localizes them with `@hebcal/locales` and Hebrew support.
 
 ## Next work
 
