@@ -37,8 +37,8 @@ The first version is a reviewable frontend prototype with three pages:
 ## Language and direction
 
 - Russian is the default interface language.
-- The Home page also has a Hebrew version with a language toggle and right-to-left layout.
-- The Yahrzeit and Contact pages remain Russian for now; the Home page language toggle is available only on Home.
+- The Home and Yahrzeit pages have Hebrew versions with a language toggle and right-to-left layout.
+- Contact remains Russian for now. The language toggle is available on Home and Yahrzeit.
 - Ukrainian is not included in the first version unless requested.
 
 ## Design direction

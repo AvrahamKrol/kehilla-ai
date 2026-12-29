@@ -93,7 +93,7 @@ This is a proposal, not an implementation. `data/` holds typed prototype content
 
 - Use semantic landmarks, keyboard-accessible navigation, clear focus indicators, and sufficient contrast.
 - Design for narrow phone widths first, then expand for desktop.
-- Use Russian (`ru`) and left-to-right direction by default. The Home page can switch to Hebrew (`he`) and right-to-left; other routes remain Russian.
+- Use Russian (`ru`) and left-to-right direction by default. Home and Yahrzeit can switch to Hebrew (`he`) and right-to-left; Contact remains Russian.
 
 ## Deferred decisions
 

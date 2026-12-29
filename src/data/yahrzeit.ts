@@ -3,6 +3,8 @@ import calendarDays from './hebrewCalendarDays.json'
 export type HebrewCalendarDay = {
   day: number
   description: string | null
+  descriptionHe?: string | null
+  descriptionHeNeedsReview?: boolean
 }
 
 export type YahrzeitMonth = {

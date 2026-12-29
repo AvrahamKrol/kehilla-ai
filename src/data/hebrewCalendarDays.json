@@ -4,123 +4,154 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш /Приношения Князей"
+        "description": "Рош Ходеш /Приношения Князей",
+        "descriptionHe": "ראש חודש / קרבנות הנשיאים"
       },
       {
         "day": 2,
-        "description": "Приношения Князей"
+        "description": "Приношения Князей",
+        "descriptionHe": "קרבנות הנשיאים"
       },
       {
         "day": 3,
-        "description": "Приношения Князей"
+        "description": "Приношения Князей",
+        "descriptionHe": "קרבנות הנשיאים"
       },
       {
         "day": 4,
-        "description": "Приношения Князей/ р. Йоханан из Рахмастривки"
+        "description": "Приношения Князей/ р. Йоханан из Рахмастривки",
+        "descriptionHe": "קרבנות הנשיאים / ר׳ יוחנן מרחמסטריווקא"
       },
       {
         "day": 5,
-        "description": "Приношения Князей/ р. Авроом Йегошуа Гешель из Апты - Огев Исроель"
+        "description": "Приношения Князей/ р. Авроом Йегошуа Гешель из Апты - Огев Исроель",
+        "descriptionHe": "קרבנות הנשיאים / ר׳ אברהם יהושע העשיל מאפטא, אוהב ישראל"
       },
       {
         "day": 6,
-        "description": "Приношения Князей/ р. Аарон Рота - Шомер Эмуним"
+        "description": "Приношения Князей/ р. Аарон Рота - Шомер Эмуним",
+        "descriptionHe": "קרבנות הנשיאים / ר׳ אהרן ראטה, שומר אמונים"
       },
       {
         "day": 7,
-        "description": "Приношения Князей"
+        "description": "Приношения Князей",
+        "descriptionHe": "קרבנות הנשיאים"
       },
       {
         "day": 8,
-        "description": "Приношения Князей"
+        "description": "Приношения Князей",
+        "descriptionHe": "קרבנות הנשיאים"
       },
       {
         "day": 9,
-        "description": "Приношения Князей/ р. Хаим Меер из Вижниц Имрей Хаим"
+        "description": "Приношения Князей/ р. Хаим Меер из Вижниц Имрей Хаим",
+        "descriptionHe": "קרבנות הנשיאים / ר׳ חיים מאיר מוויז׳ניץ, אמרי חיים"
       },
       {
         "day": 10,
-        "description": "Приношения Князей"
+        "description": "Приношения Князей",
+        "descriptionHe": "קרבנות הנשיאים"
       },
       {
         "day": 11,
-        "description": "Приношения Князей/ р. Ишайа Гурвиц - Шло аКодош"
+        "description": "Приношения Князей/ р. Ишайа Гурвиц - Шло аКодош",
+        "descriptionHe": "קרבנות הנשיאים / ר׳ ישעיה הלוי הורוויץ, השל״ה הקדוש"
       },
       {
         "day": 12,
-        "description": "Приношения Князей"
+        "description": "Приношения Князей",
+        "descriptionHe": "קרבנות הנשיאים"
       },
       {
         "day": 13,
-        "description": "р. Йосеф Каро/ р. Мойше Алших - Алших аКодош/ р. Менахем Мендел из Любавич - Ацемех Цедек"
+        "description": "р. Йосеф Каро/ р. Мойше Алших - Алших аКодош/ р. Менахем Мендел из Любавич - Ацемех Цедек",
+        "descriptionHe": "ר׳ יוסף קארו / ר׳ משה אלשיך, האלשיך הקדוש / ר׳ מנחם מנדל מליובאוויטש, צמח צדק"
       },
       {
         "day": 14,
-        "description": "Эрев Песах"
+        "description": "Эрев Песах",
+        "descriptionHe": "ערב פסח"
       },
       {
         "day": 15,
-        "description": "Песах"
+        "description": "Песах",
+        "descriptionHe": "פסח"
       },
       {
         "day": 16,
-        "description": "Песах"
+        "description": "Песах",
+        "descriptionHe": "פסח"
       },
       {
         "day": 17,
-        "description": "Песах/ р. Ицхак из Сквира"
+        "description": "Песах/ р. Ицхак из Сквира",
+        "descriptionHe": "פסח / ר׳ יצחק מסקווירא"
       },
       {
         "day": 18,
-        "description": "Песах"
+        "description": "Песах",
+        "descriptionHe": "פסח"
       },
       {
         "day": 19,
-        "description": "Песах/ р. Аарон аГадоль из Карлина"
+        "description": "Песах/ р. Аарон аГадоль из Карлина",
+        "descriptionHe": "פסח / ר׳ אהרן הגדול מקרלין"
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": "Песах/ р. Довид Лайкис(Ученик Баал Шем Това)"
+        "description": "Песах/ р. Довид Лайкис(Ученик Баал Шем Това)",
+        "descriptionHe": "פסח / ר׳ דוד לייקס (תלמיד הבעל שם טוב)",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 22,
-        "description": "р. Исроель Ицхак из Ворки"
+        "description": "р. Исроель Ицхак из Ворки",
+        "descriptionHe": "ר׳ ישראל יצחק מוורקא"
       },
       {
         "day": 23,
-        "description": "По закону большинства месяца без тахануна"
+        "description": "По закону большинства месяца без тахануна",
+        "descriptionHe": "על פי דין רוב החודש, ללא תחנון"
       },
       {
         "day": 24,
-        "description": "По закону большинства месяца без тахануна"
+        "description": "По закону большинства месяца без тахануна",
+        "descriptionHe": "על פי דין רוב החודש, ללא תחנון"
       },
       {
         "day": 25,
-        "description": "По закону большинства месяца без тахануна р. Хаим Гальберштейн - Диврей Хаим из Цанз"
+        "description": "По закону большинства месяца без тахануна р. Хаим Гальберштейн - Диврей Хаим из Цанз",
+        "descriptionHe": "על פי דין רוב החודש, ללא תחנון / ר׳ חיים הלברשטם, דברי חיים מצאנז"
       },
       {
         "day": 26,
-        "description": "По закону большинства месяца без тахануна"
+        "description": "По закону большинства месяца без тахануна",
+        "descriptionHe": "על פי דין רוב החודש, ללא תחנון"
       },
       {
         "day": 27,
-        "description": "По закону большинства месяца без тахануна"
+        "description": "По закону большинства месяца без тахануна",
+        "descriptionHe": "על פי דין רוב החודש, ללא תחנון"
       },
       {
         "day": 28,
-        "description": "По закону большинства месяца без тахануна"
+        "description": "По закону большинства месяца без тахануна",
+        "descriptionHe": "על פי דין רוב החודש, ללא תחנון"
       },
       {
         "day": 29,
-        "description": "р. Моше из Кобрина"
+        "description": "р. Моше из Кобрина",
+        "descriptionHe": "ר׳ משה מקוברין"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш / р. Хаим Виталь"
+        "description": "Рош Ходеш / р. Хаим Виталь",
+        "descriptionHe": "ראש חודש / ר׳ חיים ויטאל"
       }
     ]
   },
@@ -129,119 +160,152 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш / р. Шмуель Шмелке из Никельсбурга/ р. Менахем Мендел из Витебска/ р. Авроом из Слонима - Бейт Авроом"
+        "description": "Рош Ходеш / р. Шмуель Шмелке из Никельсбурга/ р. Менахем Мендел из Витебска/ р. Авроом из Слонима - Бейт Авроом",
+        "descriptionHe": "ראש חודש / ר׳ שמואל שמעלקא מניקלשבורג / ר׳ מנחם מנדל מוויטבסק / ר׳ אברהם מסלונים, בית אברהם"
       },
       {
         "day": 2,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 3,
-        "description": "Обычай/ р. Ишайа из Коростира"
+        "description": "Обычай/ р. Ишайа из Коростира",
+        "descriptionHe": "מנהג / ר׳ ישעיה מקורוסטישוב",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 4,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 5,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 6,
-        "description": "Песах/ р. Яаков Хаим из Детройта"
+        "description": "Песах/ р. Яаков Хаим из Детройта",
+        "descriptionHe": "פסח / ר׳ יעקב חיים מדטרויט"
       },
       {
         "day": 7,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 8,
-        "description": "р. Ирахмиель Цви из Пашисхи"
+        "description": "р. Ирахмиель Цви из Пашисхи",
+        "descriptionHe": "ר׳ ירחמיאל צבי מפשיסחא",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": "р. Моше из Звиля/ р. Довид из Тольно"
+        "description": "р. Моше из Звиля/ р. Довид из Тольно",
+        "descriptionHe": "ר׳ משה מזוויהל / ר׳ דוד מטולנה"
       },
       {
         "day": 11,
-        "description": "р. Ицхак из Радвиль/ р. Нафтоли из Ропшиц"
+        "description": "р. Ицхак из Радвиль/ р. Нафтоли из Ропшиц",
+        "descriptionHe": "ר׳ יצחק מרדוויל / ר׳ נפתלי מרופשיץ",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 12,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 13,
-        "description": "В МИНХУ Эрев Песах Шени"
+        "description": "В МИНХУ Эрев Песах Шени",
+        "descriptionHe": "במנחה: ערב פסח שני"
       },
       {
         "day": 14,
-        "description": "Песах Шени/ р. Меир Баал аНес/качество Год"
+        "description": "Песах Шени/ р. Меир Баал аНес/качество Год",
+        "descriptionHe": "פסח שני / ר׳ מאיר בעל הנס / מידת הוד"
       },
       {
         "day": 15,
-        "description": "Песах Шени"
+        "description": "Песах Шени",
+        "descriptionHe": "פסח שני"
       },
       {
         "day": 16,
-        "description": "качество Год"
+        "description": "качество Год",
+        "descriptionHe": "מידת הוד"
       },
       {
         "day": 17,
-        "description": "качество Год/ Дегель Махане Эфраим/р. Мордехай из Рахмастривки"
+        "description": "качество Год/ Дегель Махане Эфраим/р. Мордехай из Рахмастривки",
+        "descriptionHe": "מידת הוד / דגל מחנה אפרים / ר׳ מרדכי מרחמסטריווקא"
       },
       {
         "day": 18,
-        "description": "РАШБИ"
+        "description": "РАШБИ",
+        "descriptionHe": "רשב״י"
       },
       {
         "day": 19,
-        "description": "р. Менахем Мендел из Риманова/ качество Год"
+        "description": "р. Менахем Мендел из Риманова/ качество Год",
+        "descriptionHe": "ר׳ מנחם מנדל מרימנוב / מידת הוד"
       },
       {
         "day": 20,
-        "description": "р. Мордехай аМагид из Чернобыля/качество Год"
+        "description": "р. Мордехай аМагид из Чернобыля/качество Год",
+        "descriptionHe": "ר׳ מרדכי המגיד מצ׳רנוביל / מידת הוד"
       },
       {
         "day": 21,
-        "description": "р. Шимон Шломо - отец р. Моше из Савран"
+        "description": "р. Шимон Шломо - отец р. Моше из Савран",
+        "descriptionHe": "ר׳ שמעון שלמה, אביו של ר׳ משה מסאווראן",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 22,
-        "description": "р. Мордехай Шрага из Гусятина"
+        "description": "р. Мордехай Шрага из Гусятина",
+        "descriptionHe": "ר׳ מרדכי שרגא מהוסיאטין"
       },
       {
         "day": 23,
-        "description": "День Спасения Адмора зц\"л"
+        "description": "День Спасения Адмора зц\"л",
+        "descriptionHe": "יום ההצלה של האדמו״ר זצ״ל"
       },
       {
         "day": 24,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 25,
-        "description": "р. Хаим из Косова - Торас Хаим"
+        "description": "р. Хаим из Косова - Торас Хаим",
+        "descriptionHe": "ר׳ חיים מקוסוב, תורת חיים"
       },
       {
         "day": 26,
-        "description": "р. Шломо из Звиль/ р. Мордехай Йосеф из Златополи"
+        "description": "р. Шломо из Звиль/ р. Мордехай Йосеф из Златополи",
+        "descriptionHe": "ר׳ שלמה מזוויהל / ר׳ מרדכי יוסף מזלטופול"
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": "Пророк Шмуель/Качество Малхус"
+        "description": "Пророк Шмуель/Качество Малхус",
+        "descriptionHe": "שמואל הנביא / מידת מלכות"
       },
       {
         "day": 29,
-        "description": "Качество Малхус/ р. Меир из Премышлян/ Эрев Рош Ходеш"
+        "description": "Качество Малхус/ р. Меир из Премышлян/ Эрев Рош Ходеш",
+        "descriptionHe": "מידת מלכות / ר׳ מאיר מפרמישלאן / ערב ראש חודש"
       }
     ]
   },
@@ -250,123 +314,156 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш / качество Малхут"
+        "description": "Рош Ходеш / качество Малхут",
+        "descriptionHe": "ראש חודש / מידת מלכות"
       },
       {
         "day": 2,
-        "description": "р. Исроель из Вижниц - Агават Исроель р. Хаим Элозар из Мункач - Минхас Элозар/ качество Малхут"
+        "description": "р. Исроель из Вижниц - Агават Исроель р. Хаим Элозар из Мункач - Минхас Элозар/ качество Малхут",
+        "descriptionHe": "ר׳ ישראל מוויז׳ניץ, אהבת ישראל / ר׳ חיים אלעזר ממונקאטש, מנחת אלעזר / מידת מלכות"
       },
       {
         "day": 3,
-        "description": "р. Яаков Шимшон из Шепитовки/качество Малхут"
+        "description": "р. Яаков Шимшон из Шепитовки/качество Малхут",
+        "descriptionHe": "ר׳ יעקב שמשון משפיטובקה / מידת מלכות"
       },
       {
         "day": 4,
-        "description": "качество Малхут"
+        "description": "качество Малхут",
+        "descriptionHe": "מידת מלכות"
       },
       {
         "day": 5,
-        "description": "р. Вольф из Житомира/ качество Малхут"
+        "description": "р. Вольф из Житомира/ качество Малхут",
+        "descriptionHe": "ר׳ זאב מז׳יטומיר / מידת מלכות"
       },
       {
         "day": 6,
-        "description": "Швуос/р. Исроель Баал Шем Тов/ р. Авроом Мордехай из Гур - Имрей Эмес"
+        "description": "Швуос/р. Исроель Баал Шем Тов/ р. Авроом Мордехай из Гур - Имрей Эмес",
+        "descriptionHe": "שבועות / ר׳ ישראל בעל שם טוב / ר׳ אברהם מרדכי מגור, אמרי אמת"
       },
       {
         "day": 7,
-        "description": "Исру хаг"
+        "description": "Исру хаг",
+        "descriptionHe": "אסרו חג"
       },
       {
         "day": 8,
-        "description": "Дни восполнения"
+        "description": "Дни восполнения",
+        "descriptionHe": "ימי תשלומין"
       },
       {
         "day": 9,
-        "description": "р. Ицхак Айзик из Зидичева/ Дни восполнения"
+        "description": "р. Ицхак Айзик из Зидичева/ Дни восполнения",
+        "descriptionHe": "ר׳ יצחק אייזיק מזידיטשוב / ימי תשלומין"
       },
       {
         "day": 10,
-        "description": "Дни восполнения"
+        "description": "Дни восполнения",
+        "descriptionHe": "ימי תשלומין"
       },
       {
         "day": 11,
-        "description": "Дни восполнения"
+        "description": "Дни восполнения",
+        "descriptionHe": "ימי תשלומין"
       },
       {
         "day": 12,
-        "description": "Дни восполнения"
+        "description": "Дни восполнения",
+        "descriptionHe": "ימי תשלומין"
       },
       {
         "day": 13,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 14,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 15,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 16,
-        "description": "р. Мордехай Менахем Мендел из Ворки/ Обычай"
+        "description": "р. Мордехай Менахем Мендел из Ворки/ Обычай",
+        "descriptionHe": "ר׳ מרדכי מנחם מנדל מוורקא / מנהג"
       },
       {
         "day": 17,
-        "description": "р. Аарон из Кардина(Адмор Азакен) - Бейс Аарон"
+        "description": "р. Аарон из Кардина(Адмор Азакен) - Бейс Аарон",
+        "descriptionHe": "ר׳ אהרן מקרדין (האדמו״ר הזקן), בית אהרן",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 18,
-        "description": "р. Исосхор Бер из Раджиц"
+        "description": "р. Исосхор Бер из Раджиц",
+        "descriptionHe": "ר׳ יששכר בער מרדושיץ",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 19,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 20,
-        "description": "р. Зеев Бер Йоханан из Рахмастривки"
+        "description": "р. Зеев Бер Йоханан из Рахмастривки",
+        "descriptionHe": "ר׳ זאב בער יוחנן מרחמסטריווקא"
       },
       {
         "day": 21,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": "День отсылания писем спасения во время Пуримских событий"
+        "description": "День отсылания писем спасения во время Пуримских событий",
+        "descriptionHe": "יום שליחת איגרות ההצלה בזמן אירועי פורים"
       },
       {
         "day": 24,
-        "description": "р. Яаков Ицхак из Блендов/ р. Меир Йехиель из Могилиницы"
+        "description": "р. Яаков Ицхак из Блендов/ р. Меир Йехиель из Могилиницы",
+        "descriptionHe": "ר׳ יעקב יצחק מבלנדוב / ר׳ מאיר יחיאל ממוגלניצה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 25,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 26,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 29,
-        "description": "МИНХА перед Рош Ходеш"
+        "description": "МИНХА перед Рош Ходеш",
+        "descriptionHe": "מנחה לפני ראש חודש"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       }
     ]
   },
@@ -375,119 +472,153 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш / р. Клонимус Калман из Кракова - Меор Вешемеш"
+        "description": "Рош Ходеш / р. Клонимус Калман из Кракова - Меор Вешемеш",
+        "descriptionHe": "ראש חודש / ר׳ קלונימוס קלמן מקרקוב, מאור ושמש"
       },
       {
         "day": 2,
-        "description": "р. Нахман из Городонка(Ученик Баал Шем Това) р. Авроом Амагид из Триска"
+        "description": "р. Нахман из Городонка(Ученик Баал Шем Това) р. Авроом Амагид из Триска",
+        "descriptionHe": "ר׳ נחמן מהורודנקה (תלמיד הבעל שם טוב) / ר׳ אברהם המגיד מטריסק"
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "р. Пинхас из Франкфурта - Баал Афлоо"
+        "description": "р. Пинхас из Франкфурта - Баал Афлоо",
+        "descriptionHe": "ר׳ פנחס מפרנקפורט, בעל הפלאה"
       },
       {
         "day": 5,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": "р. Симха Буним из Гура - Лев Симха"
+        "description": "р. Симха Буним из Гура - Лев Симха",
+        "descriptionHe": "ר׳ שמחה בונים מגור, לב שמחה"
       },
       {
         "day": 8,
-        "description": "р. Мордехай II из Козмира"
+        "description": "р. Мордехай II из Козмира",
+        "descriptionHe": "ר׳ מרדכי השני מקוזמיר",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 11,
-        "description": "р. Цви Гирш из Зидичева - Атарат Цви"
+        "description": "р. Цви Гирш из Зидичева - Атарат Цви",
+        "descriptionHe": "ר׳ צבי הירש מזידיטשוב, עטרת צבי"
       },
       {
         "day": 12,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 13,
-        "description": "р. Мордехай из Кремениц"
+        "description": "р. Мордехай из Кремениц",
+        "descriptionHe": "ר׳ מרדכי מקרמניץ",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 14,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 15,
-        "description": "р.Хаим бен Атар - Ор Ахаим аКодош"
+        "description": "р.Хаим бен Атар - Ор Ахаим аКодош",
+        "descriptionHe": "ר׳ חיים בן עטר, אור החיים הקדוש"
       },
       {
         "day": 16,
-        "description": "р. Авроом Йегошуа Гешель из Копишниц"
+        "description": "р. Авроом Йегошуа Гешель из Копишниц",
+        "descriptionHe": "ר׳ אברהם יהושע העשיל מקופיטשניץ"
       },
       {
         "day": 17,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 18,
-        "description": "р. Яаков Арье из Радимин - Бикурей Авив"
+        "description": "р. Яаков Арье из Радимин - Бикурей Авив",
+        "descriptionHe": "ר׳ יעקב אריה מרדזימין, ביכורי אביב"
       },
       {
         "day": 19,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 20,
-        "description": "р. Шимон Шломо Малик"
+        "description": "р. Шимон Шломо Малик",
+        "descriptionHe": "ר׳ שמעון שלמה מליק",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 21,
-        "description": "р. Авроом Матитьягу из Штефенешт - Яси"
+        "description": "р. Авроом Матитьягу из Штефенешт - Яси",
+        "descriptionHe": "ר׳ אברהם מתתיהו משטפנשט, יאסי",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 22,
-        "description": "р. Шломо из Карлина"
+        "description": "р. Шломо из Карлина",
+        "descriptionHe": "ר׳ שלמה מקרלין"
       },
       {
         "day": 23,
-        "description": "р. Моше Кордоверо - Томер Двора"
+        "description": "р. Моше Кордоверо - Томер Двора",
+        "descriptionHe": "ר׳ משה קורדובירו, תומר דבורה"
       },
       {
         "day": 24,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 25,
-        "description": "р. Меир из Апты - Ор Лешамаим"
+        "description": "р. Меир из Апты - Ор Лешамаим",
+        "descriptionHe": "ר׳ מאיר מאפטא, אור לשמים",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 26,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": "р. Элозар из Леженска/ р. Моше Тейтельбоум - Исмах Моше"
+        "description": "р. Элозар из Леженска/ р. Моше Тейтельбоум - Исмах Моше",
+        "descriptionHe": "ר׳ אלעזר מליז׳נסק / ר׳ משה טייטלבוים, ישמח משה"
       },
       {
         "day": 29,
-        "description": "р. Шломо Ицхаки - РАШИ/ Эрев Рош Ходеш"
+        "description": "р. Шломо Ицхаки - РАШИ/ Эрев Рош Ходеш",
+        "descriptionHe": "ר׳ שלמה יצחקי, רש״י / ערב ראש חודש"
       }
     ]
   },
@@ -496,123 +627,158 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш / Аарон Акоен - Коен Гадоль"
+        "description": "Рош Ходеш / Аарон Акоен - Коен Гадоль",
+        "descriptionHe": "ראש חודש / אהרן הכהן, הכהן הגדול"
       },
       {
         "day": 2,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "р. БенЦион из Бобов"
+        "description": "р. БенЦион из Бобов",
+        "descriptionHe": "ר׳ בן ציון מבובוב"
       },
       {
         "day": 5,
-        "description": "р. Ицхак Луриа Ашкенази - Аризаль аКодош"
+        "description": "р. Ицхак Луриа Ашкенази - Аризаль аКодош",
+        "descriptionHe": "ר׳ יצחק לוריא אשכנזי, האריז״ל הקדוש"
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": "ДР Адмора Азакена/р. Шолом Ноах из Слонима - Нетивос Шолом"
+        "description": "ДР Адмора Азакена/р. Шолом Ноах из Слонима - Нетивос Шолом",
+        "descriptionHe": "יום ההולדת של האדמו״ר הזקן / ר׳ שלום נח מסלונים, נתיבות שלום"
       },
       {
         "day": 8,
-        "description": "МИНХА перед 9 Ава"
+        "description": "МИНХА перед 9 Ава",
+        "descriptionHe": "מנחה לפני ט׳ באב"
       },
       {
         "day": 9,
-        "description": "р. Яаков Ицхак из Люблина - Хойзе из Люблиина"
+        "description": "р. Яаков Ицхак из Люблина - Хойзе из Люблиина",
+        "descriptionHe": "ר׳ יעקב יצחק מלובלין, החוזה מלובלין"
       },
       {
         "day": 10,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 11,
-        "description": "р. Аарон из Столин-Варшава"
+        "description": "р. Аарон из Столин-Варшава",
+        "descriptionHe": "ר׳ אהרן מסטולין־ורשה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 12,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 13,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 14,
-        "description": "МИНХА Эрев 15 Ава"
+        "description": "МИНХА Эрев 15 Ава",
+        "descriptionHe": "מנחה בערב ט״ו באב"
       },
       {
         "day": 15,
-        "description": "р. Ошер II из Столина"
+        "description": "р. Ошер II из Столина",
+        "descriptionHe": "ר׳ אשר השני מסטולין"
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": "р. Шломо Хаим из Койдинов"
+        "description": "р. Шломо Хаим из Койдинов",
+        "descriptionHe": "ר׳ שלמה חיים מקוידינוב",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 18,
-        "description": "р. Цви Арье из Златополи"
+        "description": "р. Цви Арье из Златополи",
+        "descriptionHe": "ר׳ צבי אריה מזלטופול",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 19,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": "р. Аарон из Бельза"
+        "description": "р. Аарон из Бельза",
+        "descriptionHe": "ר׳ אהרן מבעלז"
       },
       {
         "day": 22,
-        "description": "р. Меир Агадоль из Премышлян"
+        "description": "р. Меир Агадоль из Премышлян",
+        "descriptionHe": "ר׳ מאיר הגדול מפרמישלאן"
       },
       {
         "day": 23,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 24,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 25,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 26,
-        "description": "р. Шломо Хаим из Садигура"
+        "description": "р. Шломо Хаим из Садигура",
+        "descriptionHe": "ר׳ שלמה חיים מסדיגורה"
       },
       {
         "day": 27,
-        "description": "р. Нохум Бернов из Садигура"
+        "description": "р. Нохум Бернов из Садигура",
+        "descriptionHe": "ר׳ נחום בערנו מסדיגורה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 28,
-        "description": "р. Йосеф Довид Малик"
+        "description": "р. Йосеф Довид Малик",
+        "descriptionHe": "ר׳ יוסף דוד מליק",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 29,
-        "description": "р. Авроом Дов из Рахмастривки/ Эрев Рош Ходеш"
+        "description": "р. Авроом Дов из Рахмастривки/ Эрев Рош Ходеш",
+        "descriptionHe": "ר׳ אברהם דב מרחמסטריווקא / ערב ראש חודש"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       }
     ]
   },
@@ -621,119 +787,152 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       },
       {
         "day": 2,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "р. Икутиель Йегуда из Сигет"
+        "description": "р. Икутиель Йегуда из Сигет",
+        "descriptionHe": "ר׳ יקותיאל יהודה מסיגט"
       },
       {
         "day": 5,
-        "description": "р. Довид Цви Шломо из Лелова"
+        "description": "р. Довид Цви Шломо из Лелова",
+        "descriptionHe": "ר׳ דוד צבי שלמה מלעלוב",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": "р. Цодок Акоен из Люблина - При Цадик"
+        "description": "р. Цодок Акоен из Люблина - При Цадик",
+        "descriptionHe": "ר׳ צדוק הכהן מלובלין, פרי צדיק"
       },
       {
         "day": 10,
-        "description": "р. Пинхас из Кориц"
+        "description": "р. Пинхас из Кориц",
+        "descriptionHe": "ר׳ פנחס מקוריץ"
       },
       {
         "day": 11,
-        "description": "р. Авроом Яаков из Садигур"
+        "description": "р. Авроом Яаков из Садигур",
+        "descriptionHe": "ר׳ אברהם יעקב מסדיגורה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 12,
-        "description": "р. Симха Буним из Прешисхи/ р. Моше Эльяким Бриа из Кожниц - Беер Моше"
+        "description": "р. Симха Буним из Прешисхи/ р. Моше Эльяким Бриа из Кожниц - Беер Моше",
+        "descriptionHe": "ר׳ שמחה בונים מפשיסחא / ר׳ משה אליקים בריעה מקוז׳ניץ, באר משה"
       },
       {
         "day": 13,
-        "description": "р. Яаков Исроель из Черкасс/ р. Ирахмиель Моше из Кожниц"
+        "description": "р. Яаков Исроель из Черкасс/ р. Ирахмиель Моше из Кожниц",
+        "descriptionHe": "ר׳ יעקב ישראל מצ׳רקאס / ר׳ ירחמיאל משה מקוז׳ניץ",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 14,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 15,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 18,
-        "description": "р. Йегуда Лива - Маараль из Праги"
+        "description": "р. Йегуда Лива - Маараль из Праги",
+        "descriptionHe": "ר׳ יהודה ליווא, המהר״ל מפראג"
       },
       {
         "day": 19,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": "р. Ури из Стрелиск"
+        "description": "р. Ури из Стрелиск",
+        "descriptionHe": "ר׳ אורי מסטרליסק"
       },
       {
         "day": 24,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 25,
-        "description": "р. Йехиель Михл Амагид из Злочева"
+        "description": "р. Йехиель Михл Амагид из Злочева",
+        "descriptionHe": "ר׳ יחיאל מיכל המגיד מזלוטשוב",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 26,
-        "description": "р. Аарон из Койдинов"
+        "description": "р. Аарон из Койдинов",
+        "descriptionHe": "ר׳ אהרן מקוידינוב"
       },
       {
         "day": 27,
-        "description": "р. Шломо Рокеах из Бельз - Сар Шолом"
+        "description": "р. Шломо Рокеах из Бельз - Сар Шолом",
+        "descriptionHe": "ר׳ שלום רוקח מבעלז, שר שלום"
       },
       {
         "day": 28,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 29,
-        "description": "р. Моше и р. Ошер из Столина/ Эрев Рош Ашана"
+        "description": "р. Моше и р. Ошер из Столина/ Эрев Рош Ашана",
+        "descriptionHe": "ר׳ משה ור׳ אשר מסטולין / ערב ראש השנה"
       }
     ]
   },
@@ -742,123 +941,156 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош ашана"
+        "description": "Рош ашана",
+        "descriptionHe": "ראש השנה"
       },
       {
         "day": 2,
-        "description": "Рош ашана р. Исроель из Столина (Франкфуртер)"
+        "description": "Рош ашана р. Исроель из Столина (Франкфуртер)",
+        "descriptionHe": "ראש השנה / ר׳ ישראל מסטולין (פרנקפורטר)",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 3,
-        "description": "Оычай"
+        "description": "Оычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 4,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 5,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 6,
-        "description": "Обычай/Шполе Зейде"
+        "description": "Обычай/Шполе Зейде",
+        "descriptionHe": "מנהג / הסבא משפולי"
       },
       {
         "day": 7,
-        "description": "Обычай/рю Нохум из Комарно"
+        "description": "Обычай/рю Нохум из Комарно",
+        "descriptionHe": "מנהג / ר׳ נחום מקומרנא",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 8,
-        "description": "Обычай/р. Ноах из Ляхович"
+        "description": "Обычай/р. Ноах из Ляхович",
+        "descriptionHe": "מנהג / ר׳ נח מלכוביץ׳"
       },
       {
         "day": 9,
-        "description": "Эрев Йом Кипур"
+        "description": "Эрев Йом Кипур",
+        "descriptionHe": "ערב יום כיפור"
       },
       {
         "day": 10,
-        "description": "Йом Кипур"
+        "description": "Йом Кипур",
+        "descriptionHe": "יום כיפור"
       },
       {
         "day": 11,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 12,
-        "description": "р. Авроом Ангел"
+        "description": "р. Авроом Ангел",
+        "descriptionHe": "ר׳ אברהם המלאך"
       },
       {
         "day": 13,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 14,
-        "description": "р. Исроель аМагид из Кожниц"
+        "description": "р. Исроель аМагид из Кожниц",
+        "descriptionHe": "ר׳ ישראל המגיד מקוז׳ניץ"
       },
       {
         "day": 15,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 16,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 17,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 18,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 19,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 20,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 21,
-        "description": "Суккос"
+        "description": "Суккос",
+        "descriptionHe": "סוכות"
       },
       {
         "day": 22,
-        "description": "Шмини Ацерет"
+        "description": "Шмини Ацерет",
+        "descriptionHe": "שמיני עצרת"
       },
       {
         "day": 23,
-        "description": "Симхас Тора"
+        "description": "Симхас Тора",
+        "descriptionHe": "שמחת תורה"
       },
       {
         "day": 24,
-        "description": "Толдос Яаков Йосеф из Полонное"
+        "description": "Толдос Яаков Йосеф из Полонное",
+        "descriptionHe": "תולדות יעקב יוסף מפולנאה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 25,
-        "description": "р. Леви Ицхак из Бердичева"
+        "description": "р. Леви Ицхак из Бердичева",
+        "descriptionHe": "ר׳ לוי יצחק מברדיטשוב"
       },
       {
         "day": 26,
-        "description": "р. Ошер из Столина"
+        "description": "р. Ошер из Столина",
+        "descriptionHe": "ר׳ אשר מסטולין"
       },
       {
         "day": 27,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 28,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 29,
-        "description": "Шимон аЦадик/ р. Менахем Мендел из Вижниц(Цемах цадик)"
+        "description": "Шимон аЦадик/ р. Менахем Мендел из Вижниц(Цемах цадик)",
+        "descriptionHe": "שמעון הצדיק / ר׳ מנחם מנדל מוויז׳ניץ (צמח צדיק)"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       }
     ]
   },
@@ -867,123 +1099,159 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       },
       {
         "day": 2,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 3,
-        "description": "р. Исроель из Ружин"
+        "description": "р. Исроель из Ружин",
+        "descriptionHe": "ר׳ ישראל מרוז׳ין"
       },
       {
         "day": 4,
-        "description": "р. Клонимус Калман из Пясечно"
+        "description": "р. Клонимус Калман из Пясечно",
+        "descriptionHe": "ר׳ קלונימוס קלמן מפיאסצנה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 5,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": "р. Авроом Моше аГадоль из Пшеверск"
+        "description": "р. Авроом Моше аГадоль из Пшеверск",
+        "descriptionHe": "ר׳ אברהם משה הגדול מפשבורסק",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 10,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 11,
-        "description": "р. Менахем Нохум из Чернобыля Меор Эйнаим"
+        "description": "р. Менахем Нохум из Чернобыля Меор Эйнаим",
+        "descriptionHe": "ר׳ מנחם נחום מצ׳רנוביל, מאור עיניים"
       },
       {
         "day": 12,
-        "description": "р. Зеев Вольф Кицес (Ученик Баал шем Това)"
+        "description": "р. Зеев Вольф Кицес (Ученик Баал шем Това)",
+        "descriptionHe": "ר׳ זאב וולף קיצעס (תלמיד הבעל שם טוב)",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 13,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 14,
-        "description": "р. Авроом Элимелех из Карлин"
+        "description": "р. Авроом Элимелех из Карлин",
+        "descriptionHe": "ר׳ אברהם אלימלך מקרלין"
       },
       {
         "day": 15,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": "р. Менахем Мендел из Косова Аават Шолом"
+        "description": "р. Менахем Мендел из Косова Аават Шолом",
+        "descriptionHe": "ר׳ מנחם מנדל מקוסוב, אהבת שלום"
       },
       {
         "day": 18,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 19,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 20,
-        "description": "р. Шолом из Каминка"
+        "description": "р. Шолом из Каминка",
+        "descriptionHe": "ר׳ שלום מקמינקה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 21,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 22,
-        "description": "р. Довид Шломо-Арвей Нахаль"
+        "description": "р. Довид Шломо-Арвей Нахаль",
+        "descriptionHe": "ר׳ דוד שלמה, ערבי נחל",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 23,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 24,
-        "description": "р. Гедалия Моше из Звиль"
+        "description": "р. Гедалия Моше из Звиль",
+        "descriptionHe": "ר׳ גדליה משה מזוויהל",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 25,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 26,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 29,
-        "description": "В МИНХУ перед Рош Ходеш"
+        "description": "В МИНХУ перед Рош Ходеш",
+        "descriptionHe": "במנחה לפני ראש חודש"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш / р. Цви Гирш из Риманова (а если месяц неполный, то Йорцайт 29)"
+        "description": "Рош Ходеш / р. Цви Гирш из Риманова (а если месяц неполный, то Йорцайт 29)",
+        "descriptionHe": "ראש חודש / ר׳ צבי הירש מרימנוב (ואם החודש חסר, היארצייט בכ״ט)"
       }
     ]
   },
@@ -992,123 +1260,160 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       },
       {
         "day": 2,
-        "description": "р. Мешулам Файвиш из Забриз Аёшер Диврей Хаим"
+        "description": "р. Мешулам Файвиш из Забриз Аёшер Диврей Хаим",
+        "descriptionHe": "ר׳ משולם פייביש מזברז׳, יושר דברי חיים",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 5,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 8,
-        "description": "р. Аарон из Чернобыля"
+        "description": "р. Аарон из Чернобыля",
+        "descriptionHe": "ר׳ אהרן מצ׳רנוביל"
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": "день рождения Франкфуртера"
+        "description": "день рождения Франкфуртера",
+        "descriptionHe": "יום הולדתו של פרנקפורטר",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 11,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 12,
-        "description": "р. Авром Дов из Овруча Абат Аин"
+        "description": "р. Авром Дов из Овруча Абат Аин",
+        "descriptionHe": "ר׳ אברהם דב מאווריטש, בת עין",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 13,
-        "description": "р. Исроель из Чортков"
+        "description": "р. Исроель из Чортков",
+        "descriptionHe": "ר׳ ישראל מצ׳ורטקוב"
       },
       {
         "day": 14,
-        "description": "р. Менахем Нохум из Чипенешт"
+        "description": "р. Менахем Нохум из Чипенешт",
+        "descriptionHe": "ר׳ מנחם נחום מצ׳פנשט",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 15,
-        "description": "р. Довид из Сквира"
+        "description": "р. Довид из Сквира",
+        "descriptionHe": "ר׳ דוד מסקווירא"
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": "()"
+        "description": "()",
+        "descriptionHe": "()",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 18,
-        "description": "р. Борух из Меджибуж"
+        "description": "р. Борух из Меджибуж",
+        "descriptionHe": "ר׳ ברוך ממז׳יבוז׳"
       },
       {
         "day": 19,
-        "description": "р. Дов Бер Магид из Межерич"
+        "description": "р. Дов Бер Магид из Межерич",
+        "descriptionHe": "ר׳ דב בער, המגיד ממזריטש"
       },
       {
         "day": 20,
-        "description": "р. Мешулам Файвиш изКремениц р. Йоханан из Рахмастривки(Второй)"
+        "description": "р. Мешулам Файвиш изКремениц р. Йоханан из Рахмастривки(Второй)",
+        "descriptionHe": "ר׳ משולם פייביש מקרמניץ / ר׳ יוחנן מרחמסטריווקא (השני)",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 21,
-        "description": "р. Йоханан из Столин-Карлин"
+        "description": "р. Йоханан из Столин-Карлин",
+        "descriptionHe": "ר׳ יוחנן מסטולין־קרלין"
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": "р. Элимелех из Гродзиск"
+        "description": "р. Элимелех из Гродзиск",
+        "descriptionHe": "ר׳ אלימלך מגרודז׳יסק",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 24,
-        "description": "в МИНХУ перед Ханукой"
+        "description": "в МИНХУ перед Ханукой",
+        "descriptionHe": "במנחה לפני חנוכה"
       },
       {
         "day": 25,
-        "description": "Ханука р. Йоханан из Тольно"
+        "description": "Ханука р. Йоханан из Тольно",
+        "descriptionHe": "חנוכה / ר׳ יוחנן מטולנה"
       },
       {
         "day": 26,
-        "description": "Ханука"
+        "description": "Ханука",
+        "descriptionHe": "חנוכה"
       },
       {
         "day": 27,
-        "description": "Ханука р. Хаим из Черновиц - Беер Маим Хаим"
+        "description": "Ханука р. Хаим из Черновиц - Беер Маим Хаим",
+        "descriptionHe": "חנוכה / ר׳ חיים מצ׳רנוביץ, באר מים חיים"
       },
       {
         "day": 28,
-        "description": "Ханука"
+        "description": "Ханука",
+        "descriptionHe": "חנוכה"
       },
       {
         "day": 29,
-        "description": "Ханука р. Исроель из Гусятина Эрев Рош Ходеш"
+        "description": "Ханука р. Исроель из Гусятина Эрев Рош Ходеш",
+        "descriptionHe": "חנוכה / ר׳ ישראל מהוסיאטין / ערב ראש חודש"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш и Ханука"
+        "description": "Рош Ходеш и Ханука",
+        "descriptionHe": "ראש חודש וחנוכה"
       }
     ]
   },
@@ -1117,119 +1422,152 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       },
       {
         "day": 2,
-        "description": "Ханука\n(Ханука)"
+        "description": "Ханука\n(Ханука)",
+        "descriptionHe": "חנוכה / (חנוכה)"
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 5,
-        "description": "р. Аарон из Титев(внук Баал Шем Това) р. Авроом Яаков (второй) из Садигур Абир Яаков"
+        "description": "р. Аарон из Титев(внук Баал Шем Това) р. Авроом Яаков (второй) из Садигур Абир Яаков",
+        "descriptionHe": "ר׳ אהרן מטיטייב (נכד הבעל שם טוב) / ר׳ אברהם יעקב (השני) מסדיגורה, אביר יעקב",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 6,
-        "description": "р. Йехезкель Шрага из Шиново"
+        "description": "р. Йехезкель Шрага из Шиново",
+        "descriptionHe": "ר׳ יחזקאל שרגא משינובה"
       },
       {
         "day": 7,
-        "description": "р. Цви сын Баал Шем Това р. Борух из Каминка"
+        "description": "р. Цви сын Баал Шем Това р. Борух из Каминка",
+        "descriptionHe": "ר׳ צבי בן הבעל שם טוב / ר׳ ברוך מקמינקה"
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 11,
-        "description": "р. Довид из Златополи"
+        "description": "р. Довид из Златополи",
+        "descriptionHe": "ר׳ דוד מזלטופול",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 12,
-        "description": "р. Мойше из Пшеверск Ор Пней Мойше"
+        "description": "р. Мойше из Пшеверск Ор Пней Мойше",
+        "descriptionHe": "ר׳ משה מפשבורסק, אור פני משה"
       },
       {
         "day": 13,
-        "description": "р. Мойше из Лелова"
+        "description": "р. Мойше из Лелова",
+        "descriptionHe": "ר׳ משה מלעלוב"
       },
       {
         "day": 14,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 15,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": "р. Арье Лейб Лифшиц из Вишница Арье дебей Илой"
+        "description": "р. Арье Лейб Лифшиц из Вишница Арье дебей Илой",
+        "descriptionHe": "ר׳ אריה לייב ליפשיץ מווישניצה, אריה דבי עילאי",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 18,
-        "description": "р. Цви Элимелех из Динова Бней Исосхор"
+        "description": "р. Цви Элимелех из Динова Бней Исосхор",
+        "descriptionHe": "ר׳ צבי אלימלך מדינוב, בני יששכר"
       },
       {
         "day": 19,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 20,
-        "description": "Рамбам"
+        "description": "Рамбам",
+        "descriptionHe": "רמב״ם"
       },
       {
         "day": 21,
-        "description": "р. Исроель Дов из Виледник Шеерис Исроель"
+        "description": "р. Исроель Дов из Виледник Шеерис Исроель",
+        "descriptionHe": "ר׳ ישראל דב מווילדניק, שארית ישראל"
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 24,
-        "description": "р. Шнеур Залман из Ляди Баал аТания р. Йосеф из Ямполи"
+        "description": "р. Шнеур Залман из Ляди Баал аТания р. Йосеф из Ямполи",
+        "descriptionHe": "ר׳ שניאור זלמן מליאדי, בעל התניא / ר׳ יוסף מיאמפולי"
       },
       {
         "day": 25,
-        "description": "р. Мойше Цви из Савран"
+        "description": "р. Мойше Цви из Савран",
+        "descriptionHe": "ר׳ משה צבי מסאווראן"
       },
       {
         "day": 26,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 29,
-        "description": "р. Ирахмиель Исроель Ицхак из Алексанра Исмах Исроель Эрев Рош Ходеш"
+        "description": "р. Ирахмиель Исроель Ицхак из Алексанра Исмах Исроель Эрев Рош Ходеш",
+        "descriptionHe": "ר׳ ירחמיאל ישראל יצחק מאלכסנדר, ישמח ישראל / ערב ראש חודש",
+        "descriptionHeNeedsReview": true
       }
     ]
   },
@@ -1238,123 +1576,159 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       },
       {
         "day": 2,
-        "description": "р. Мешулам Зуше из Аниполи. р. Симха Буним из Ворки"
+        "description": "р. Мешулам Зуше из Аниполи. р. Симха Буним из Ворки",
+        "descriptionHe": "ר׳ משולם זושא מאניפולי / ר׳ שמחה בונים מוורקא"
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "р. Мойше Йегуда Лейб из Сасов"
+        "description": "р. Мойше Йегуда Лейб из Сасов",
+        "descriptionHe": "ר׳ משה יהודה לייב מסאסוב"
       },
       {
         "day": 5,
-        "description": "р. Йегуда Арье Лейб из Гур Сфас Эмес"
+        "description": "р. Йегуда Арье Лейб из Гур Сфас Эмес",
+        "descriptionHe": "ר׳ יהודה אריה לייב מגור, שפת אמת"
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": "р. Довид из Лелова/ р. Носон Довид из Парциба"
+        "description": "р. Довид из Лелова/ р. Носон Довид из Парциба",
+        "descriptionHe": "ר׳ דוד מלעלוב / ר׳ נתן דוד מפרציווא",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": "р. Шолом Шараби Рашаш/ р. Йосеф Ицхак из Любавич Раяц"
+        "description": "р. Шолом Шараби Рашаш/ р. Йосеф Ицхак из Любавич Раяц",
+        "descriptionHe": "ר׳ שלום שרעבי, הרש״ש / ר׳ יוסף יצחק מליובאוויטש, הריי״צ"
       },
       {
         "day": 11,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 12,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 13,
-        "description": "р. Мордехай из Лехович"
+        "description": "р. Мордехай из Лехович",
+        "descriptionHe": "ר׳ מרדכי מלכוביץ׳",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 14,
-        "description": "МИНХА Эрев Рош Ашана деревьев"
+        "description": "МИНХА Эрев Рош Ашана деревьев",
+        "descriptionHe": "מנחה בערב ראש השנה לאילנות"
       },
       {
         "day": 15,
-        "description": "Рош Ашана деревьев"
+        "description": "Рош Ашана деревьев",
+        "descriptionHe": "ראש השנה לאילנות"
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": "р. Йехезкель из Козмира"
+        "description": "р. Йехезкель из Козмира",
+        "descriptionHe": "ר׳ יחזקאל מקוזמיר"
       },
       {
         "day": 18,
-        "description": "р. Мойше из Людмира сын р. Шломо из Карлина"
+        "description": "р. Мойше из Людмира сын р. Шломо из Карлина",
+        "descriptionHe": "ר׳ משה מלודמיר, בנו של ר׳ שלמה מקרלין",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 19,
-        "description": "р. Шмуель мз Слонима Диарей Шмуель"
+        "description": "р. Шмуель мз Слонима Диарей Шмуель",
+        "descriptionHe": "ר׳ שמואל מסלונים, דברי שמואל",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": "р. Ицхак из Нашхиз"
+        "description": "р. Ицхак из Нашхиз",
+        "descriptionHe": "ר׳ יצחק מנשכיז",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 22,
-        "description": "р. Менахем Мендл из Коцк"
+        "description": "р. Менахем Мендл из Коцк",
+        "descriptionHe": "ר׳ מנחם מנדל מקוצק"
       },
       {
         "day": 23,
-        "description": "р. Йегошуа из Бельза"
+        "description": "р. Йегошуа из Бельза",
+        "descriptionHe": "ר׳ יהושע מבעלז"
       },
       {
         "day": 24,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 25,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 26,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": "р. Нохум из Рахмастривки"
+        "description": "р. Нохум из Рахмастривки",
+        "descriptionHe": "ר׳ נחום מרחמסטריווקא",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 29,
-        "description": "МИНХАЭрев Рош Ходеш"
+        "description": "МИНХАЭрев Рош Ходеш",
+        "descriptionHe": "מנחה בערב ראש חודש"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       }
     ]
   },
@@ -1363,119 +1737,152 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       },
       {
         "day": 2,
-        "description": "р. Исроель из Гур / Бейс Исроель"
+        "description": "р. Исроель из Гур / Бейс Исроель",
+        "descriptionHe": "ר׳ ישראל מגור, בית ישראל"
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "р. Арье Лейб Шаргас из Ровно"
+        "description": "р. Арье Лейб Шаргас из Ровно",
+        "descriptionHe": "ר׳ אריה לייב שרגא מרובנה",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 5,
-        "description": "р. Зеев Вольф из Черно-Остро / р. Мордехай Шломо из Боян"
+        "description": "р. Зеев Вольф из Черно-Остро / р. Мордехай Шломо из Боян",
+        "descriptionHe": "ר׳ זאב וולף מצ׳רנו־אוסטרו / ר׳ מרדכי שלמה מבויאן",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": "Мойше Рабейну / р. Ицхак Айзик из Калев"
+        "description": "Мойше Рабейну / р. Ицхак Айзик из Калев",
+        "descriptionHe": "משה רבנו / ר׳ יצחק אייזיק מקאלוב"
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": "р. Йосеф Борух сын МОУШ Агутер Ид из Найштат"
+        "description": "р. Йосеф Борух сын МОУШ Агутер Ид из Найштат",
+        "descriptionHe": "ר׳ יוסף ברוך בן מו״ה משה, דער גוטער איד מניישטאט",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 11,
-        "description": "Обычай / Хидо /р. Авроом из Сохачев Авней Незер"
+        "description": "Обычай / Хидо /р. Авроом из Сохачев Авней Незер",
+        "descriptionHe": "מנהג / חיד״א / ר׳ אברהם מסוכטשוב, אבני נזר"
       },
       {
         "day": 12,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 13,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 14,
-        "description": "Пурим"
+        "description": "Пурим",
+        "descriptionHe": "פורים"
       },
       {
         "day": 15,
-        "description": "Пурим"
+        "description": "Пурим",
+        "descriptionHe": "פורים"
       },
       {
         "day": 16,
-        "description": "Обычай / р. Элозар Менахем Мендел из Лелова"
+        "description": "Обычай / р. Элозар Менахем Мендел из Лелова",
+        "descriptionHe": "מנהג / ר׳ אלעזר מנחם מנדל מלעלוב"
       },
       {
         "day": 17,
-        "description": "Обычай / р. Ицхак из Боян Пахад Ицхак"
+        "description": "Обычай / р. Ицхак из Боян Пахад Ицхак",
+        "descriptionHe": "מנהג / ר׳ יצחק מבויאן, פחד יצחק"
       },
       {
         "day": 18,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 19,
-        "description": "р. Довид из Динова Цемах Довид"
+        "description": "р. Довид из Динова Цемах Довид",
+        "descriptionHe": "ר׳ דוד מדינוב, צמח דוד"
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": "р. Элимелех из Лиженска Ноам Элимелех"
+        "description": "р. Элимелех из Лиженска Ноам Элимелех",
+        "descriptionHe": "ר׳ אלימלך מליז׳נסק, נועם אלימלך"
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": "Обычай Милуим / р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим"
+        "description": "Обычай Милуим / р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим",
+        "descriptionHe": "מנהג המילואים / ר׳ חיים חייקל מאמדור / ר׳ יצחק מאיר מגור, חידושי הרי״ם"
       },
       {
         "day": 24,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 25,
-        "description": "Обычай Милуим / р. Авроом Гершон из Китова"
+        "description": "Обычай Милуим / р. Авроом Гершон из Китова",
+        "descriptionHe": "מנהג המילואים / ר׳ אברהם גרשון מקיטוב"
       },
       {
         "day": 26,
-        "description": "Обычай Милуим / р. Элиезер Липа из Гемельник Орах Лецадик"
+        "description": "Обычай Милуим / р. Элиезер Липа из Гемельник Орах Лецадик",
+        "descriptionHe": "מנהג המילואים / ר׳ אליעזר ליפא מגומלניק, אורח לצדיק",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 27,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 28,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 29,
-        "description": "Обычай Милуим / р. Шломо из Радомска Тиферес Шломо / Эрев Рош Ходеш"
+        "description": "Обычай Милуим / р. Шломо из Радомска Тиферес Шломо / Эрев Рош Ходеш",
+        "descriptionHe": "מנהג המילואים / ר׳ שלמה הכהן מראדומסק, תפארת שלמה / ערב ראש חודש"
       }
     ]
   },
@@ -1484,123 +1891,156 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш / р. Борух из Горелиц"
+        "description": "Рош Ходеш / р. Борух из Горелиц",
+        "descriptionHe": "ראש חודש / ר׳ ברוך מגורליץ"
       },
       {
         "day": 2,
-        "description": "р. Исроель из Гур Бейс Исроель"
+        "description": "р. Исроель из Гур Бейс Исроель",
+        "descriptionHe": "ר׳ ישראל מגור, בית ישראל"
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "(р. Лейб Шаргас из Ровно)"
+        "description": "(р. Лейб Шаргас из Ровно)",
+        "descriptionHe": "(ר׳ לייב שרגא מרובנה)",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 5,
-        "description": "р. Зеев Вольф из Черно-Остро / р. Шломо Мордехай из Боян"
+        "description": "р. Зеев Вольф из Черно-Остро / р. Шломо Мордехай из Боян",
+        "descriptionHe": "ר׳ זאב וולף מצ׳רנו־אוסטרו / ר׳ שלמה מרדכי מבויאן",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": "Мойше Рабейну"
+        "description": "Мойше Рабейну",
+        "descriptionHe": "משה רבנו"
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": "р. Йосеф Борух бен МОУШ Анойтер Йуд из Найштат"
+        "description": "р. Йосеф Борух бен МОУШ Анойтер Йуд из Найштат",
+        "descriptionHe": "ר׳ יוסף ברוך בן מו״ה משה, דער גוטער איד מניישטאט",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 11,
-        "description": "Хидо / р. Авроом из Сохачев Авней Незер"
+        "description": "Хидо / р. Авроом из Сохачев Авней Незер",
+        "descriptionHe": "חיד״א / ר׳ אברהם מסוכטשוב, אבני נזר"
       },
       {
         "day": 12,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 13,
-        "description": "МИНХАЭрев Пурим Котон"
+        "description": "МИНХАЭрев Пурим Котон",
+        "descriptionHe": "מנחה בערב פורים קטן"
       },
       {
         "day": 14,
-        "description": "Пурим Котон"
+        "description": "Пурим Котон",
+        "descriptionHe": "פורים קטן"
       },
       {
         "day": 15,
-        "description": "Пурим Котон"
+        "description": "Пурим Котон",
+        "descriptionHe": "פורים קטן"
       },
       {
         "day": 16,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 17,
-        "description": "р. Ицхак из Боян Пахад Ицхак"
+        "description": "р. Ицхак из Боян Пахад Ицхак",
+        "descriptionHe": "ר׳ יצחק מבויאן, פחד יצחק"
       },
       {
         "day": 18,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 19,
-        "description": "р. Довид из Динова Ацемех Довид"
+        "description": "р. Довид из Динова Ацемех Довид",
+        "descriptionHe": "ר׳ דוד מדינוב, צמח דוד"
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": "р. Элимелех из Леженска Ноам Элимелех"
+        "description": "р. Элимелех из Леженска Ноам Элимелех",
+        "descriptionHe": "ר׳ אלימלך מליז׳נסק, נועם אלימלך"
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": "р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим"
+        "description": "р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим",
+        "descriptionHe": "ר׳ חיים חייקל מאמדור / ר׳ יצחק מאיר מגור, חידושי הרי״ם"
       },
       {
         "day": 24,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 25,
-        "description": "р. Авроом Гершон из Китова"
+        "description": "р. Авроом Гершон из Китова",
+        "descriptionHe": "ר׳ אברהם גרשון מקיטוב"
       },
       {
         "day": 26,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 27,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 28,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 29,
-        "description": "р. Шломо Акоен из Радомска Тиферес Шломо / Эрев Рош Ходеш"
+        "description": "р. Шломо Акоен из Радомска Тиферес Шломо / Эрев Рош Ходеш",
+        "descriptionHe": "ר׳ שלמה הכהן מראדומסק, תפארת שלמה / ערב ראש חודש"
       },
       {
         "day": 30,
-        "description": "Рош Ходеш"
+        "description": "Рош Ходеш",
+        "descriptionHe": "ראש חודש"
       }
     ]
   },
@@ -1609,119 +2049,151 @@
     "days": [
       {
         "day": 1,
-        "description": "Рош Ходеш / р. Борух из Горелиц"
+        "description": "Рош Ходеш / р. Борух из Горелиц",
+        "descriptionHe": "ראש חודש / ר׳ ברוך מגורליץ"
       },
       {
         "day": 2,
-        "description": "р. Исроель из Гур Бейс Исроель"
+        "description": "р. Исроель из Гур Бейс Исроель",
+        "descriptionHe": "ר׳ ישראל מגור, בית ישראל"
       },
       {
         "day": 3,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 4,
-        "description": "(р. Лейб Шаргас из Ровно)"
+        "description": "(р. Лейб Шаргас из Ровно)",
+        "descriptionHe": "(ר׳ לייב שרגא מרובנה)",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 5,
-        "description": "р. Зеев Вольф из Черно-Остро / р. Шломо Мордехай из Боян"
+        "description": "р. Зеев Вольф из Черно-Остро / р. Шломо Мордехай из Боян",
+        "descriptionHe": "ר׳ זאב וולף מצ׳רנו־אוסטרו / ר׳ שלמה מרדכי מבויאן",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 6,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 7,
-        "description": "Мойше Рабейну"
+        "description": "Мойше Рабейну",
+        "descriptionHe": "משה רבנו"
       },
       {
         "day": 8,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 9,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 10,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 11,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 12,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 13,
-        "description": "Обычай"
+        "description": "Обычай",
+        "descriptionHe": "מנהג"
       },
       {
         "day": 14,
-        "description": "Пурим"
+        "description": "Пурим",
+        "descriptionHe": "פורים"
       },
       {
         "day": 15,
-        "description": "Пурим"
+        "description": "Пурим",
+        "descriptionHe": "פורים"
       },
       {
         "day": 16,
-        "description": "Обычай / р. Элозар Менахем Мендел из Лелова"
+        "description": "Обычай / р. Элозар Менахем Мендел из Лелова",
+        "descriptionHe": "מנהג / ר׳ אלעזר מנחם מנדל מלעלוב"
       },
       {
         "day": 17,
-        "description": "Обычай / р. Ицхак из Боян Пахад Ицхак"
+        "description": "Обычай / р. Ицхак из Боян Пахад Ицхак",
+        "descriptionHe": "מנהג / ר׳ יצחק מבויאן, פחד יצחק"
       },
       {
         "day": 18,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 19,
-        "description": "р. Довид из Динова Ацемех Довид"
+        "description": "р. Довид из Динова Ацемех Довид",
+        "descriptionHe": "ר׳ דוד מדינוב, צמח דוד"
       },
       {
         "day": 20,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 21,
-        "description": "р. Элимелех из Леженска Ноам Элимелех"
+        "description": "р. Элимелех из Леженска Ноам Элимелех",
+        "descriptionHe": "ר׳ אלימלך מליז׳נסק, נועם אלימלך"
       },
       {
         "day": 22,
-        "description": null
+        "description": null,
+        "descriptionHe": null
       },
       {
         "day": 23,
-        "description": "Обычай Милуим / р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим"
+        "description": "Обычай Милуим / р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим",
+        "descriptionHe": "מנהג המילואים / ר׳ חיים חייקל מאמדור / ר׳ יצחק מאיר מגור, חידושי הרי״ם"
       },
       {
         "day": 24,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 25,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 26,
-        "description": "Обычай Милуим / р. Элиезер Липа из Хмельник Аорех лецадик"
+        "description": "Обычай Милуим / р. Элиезер Липа из Хмельник Аорех лецадик",
+        "descriptionHe": "מנהג המילואים / ר׳ אליעזר ליפא מחמלניק, אורח לצדיק",
+        "descriptionHeNeedsReview": true
       },
       {
         "day": 27,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 28,
-        "description": "Обычай Милуим"
+        "description": "Обычай Милуим",
+        "descriptionHe": "מנהג המילואים"
       },
       {
         "day": 29,
-        "description": "Обычай Милуим / р. Шломо Акоен из Радомска Тиферес Шломо / Эрев Рош Ходеш"
+        "description": "Обычай Милуим / р. Шломо Акоен из Радомска Тиферес Шломо / Эрев Рош Ходеш",
+        "descriptionHe": "מנהג המילואים / ר׳ שלמה הכהן מראדומסק, תפארת שלמה / ערב ראש חודש"
       }
     ]
   }

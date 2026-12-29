@@ -12,7 +12,13 @@ export default function RootCmp() {
   const direction = language === 'he' ? 'rtl' : 'ltr'
 
   useEffect(() => {
-    if (location.pathname !== '/' && language !== 'ru') setLanguage('ru')
+    if (
+      location.pathname !== '/' &&
+      location.pathname !== '/yahrzeit' &&
+      language !== 'ru'
+    ) {
+      setLanguage('ru')
+    }
   }, [language, location.pathname])
 
   useEffect(() => {
@@ -25,12 +31,17 @@ export default function RootCmp() {
       <AppHeader
         language={language}
         onLanguageChange={setLanguage}
-        showLanguageSwitch={location.pathname === '/'}
+        showLanguageSwitch={
+          location.pathname === '/' || location.pathname === '/yahrzeit'
+        }
       />
       <main id="main-content" className="main-content">
         <Routes>
           <Route path="/" element={<HomePage language={language} />} />
-          <Route path="/yahrzeit" element={<YahrzeitPage />} />
+          <Route
+            path="/yahrzeit"
+            element={<YahrzeitPage language={language} />}
+          />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<HomePage language={language} />} />
         </Routes>
