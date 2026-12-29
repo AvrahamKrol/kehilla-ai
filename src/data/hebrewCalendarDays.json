@@ -1,0 +1,1728 @@
+{
+  "nissan": {
+    "name": "Нисан",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш /Приношения Князей"
+      },
+      {
+        "day": 2,
+        "description": "Приношения Князей"
+      },
+      {
+        "day": 3,
+        "description": "Приношения Князей"
+      },
+      {
+        "day": 4,
+        "description": "Приношения Князей/ р. Йоханан из Рахмастривки"
+      },
+      {
+        "day": 5,
+        "description": "Приношения Князей/ р. Авроом Йегошуа Гешель из Апты - Огев Исроель"
+      },
+      {
+        "day": 6,
+        "description": "Приношения Князей/ р. Аарон Рота - Шомер Эмуним"
+      },
+      {
+        "day": 7,
+        "description": "Приношения Князей"
+      },
+      {
+        "day": 8,
+        "description": "Приношения Князей"
+      },
+      {
+        "day": 9,
+        "description": "Приношения Князей/ р. Хаим Меер из Вижниц Имрей Хаим"
+      },
+      {
+        "day": 10,
+        "description": "Приношения Князей"
+      },
+      {
+        "day": 11,
+        "description": "Приношения Князей/ р. Ишайа Гурвиц - Шло аКодош"
+      },
+      {
+        "day": 12,
+        "description": "Приношения Князей"
+      },
+      {
+        "day": 13,
+        "description": "р. Йосеф Каро/ р. Мойше Алших - Алших аКодош/ р. Менахем Мендел из Любавич - Ацемех Цедек"
+      },
+      {
+        "day": 14,
+        "description": "Эрев Песах"
+      },
+      {
+        "day": 15,
+        "description": "Песах"
+      },
+      {
+        "day": 16,
+        "description": "Песах"
+      },
+      {
+        "day": 17,
+        "description": "Песах/ р. Ицхак из Сквира"
+      },
+      {
+        "day": 18,
+        "description": "Песах"
+      },
+      {
+        "day": 19,
+        "description": "Песах/ р. Аарон аГадоль из Карлина"
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": "Песах/ р. Довид Лайкис(Ученик Баал Шем Това)"
+      },
+      {
+        "day": 22,
+        "description": "р. Исроель Ицхак из Ворки"
+      },
+      {
+        "day": 23,
+        "description": "По закону большинства месяца без тахануна"
+      },
+      {
+        "day": 24,
+        "description": "По закону большинства месяца без тахануна"
+      },
+      {
+        "day": 25,
+        "description": "По закону большинства месяца без тахануна р. Хаим Гальберштейн - Диврей Хаим из Цанз"
+      },
+      {
+        "day": 26,
+        "description": "По закону большинства месяца без тахануна"
+      },
+      {
+        "day": 27,
+        "description": "По закону большинства месяца без тахануна"
+      },
+      {
+        "day": 28,
+        "description": "По закону большинства месяца без тахануна"
+      },
+      {
+        "day": 29,
+        "description": "р. Моше из Кобрина"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш / р. Хаим Виталь"
+      }
+    ]
+  },
+  "iyar": {
+    "name": "Ияр",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш / р. Шмуель Шмелке из Никельсбурга/ р. Менахем Мендел из Витебска/ р. Авроом из Слонима - Бейт Авроом"
+      },
+      {
+        "day": 2,
+        "description": "Обычай"
+      },
+      {
+        "day": 3,
+        "description": "Обычай/ р. Ишайа из Коростира"
+      },
+      {
+        "day": 4,
+        "description": "Обычай"
+      },
+      {
+        "day": 5,
+        "description": "Обычай"
+      },
+      {
+        "day": 6,
+        "description": "Песах/ р. Яаков Хаим из Детройта"
+      },
+      {
+        "day": 7,
+        "description": null
+      },
+      {
+        "day": 8,
+        "description": "р. Ирахмиель Цви из Пашисхи"
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": "р. Моше из Звиля/ р. Довид из Тольно"
+      },
+      {
+        "day": 11,
+        "description": "р. Ицхак из Радвиль/ р. Нафтоли из Ропшиц"
+      },
+      {
+        "day": 12,
+        "description": null
+      },
+      {
+        "day": 13,
+        "description": "В МИНХУ Эрев Песах Шени"
+      },
+      {
+        "day": 14,
+        "description": "Песах Шени/ р. Меир Баал аНес/качество Год"
+      },
+      {
+        "day": 15,
+        "description": "Песах Шени"
+      },
+      {
+        "day": 16,
+        "description": "качество Год"
+      },
+      {
+        "day": 17,
+        "description": "качество Год/ Дегель Махане Эфраим/р. Мордехай из Рахмастривки"
+      },
+      {
+        "day": 18,
+        "description": "РАШБИ"
+      },
+      {
+        "day": 19,
+        "description": "р. Менахем Мендел из Риманова/ качество Год"
+      },
+      {
+        "day": 20,
+        "description": "р. Мордехай аМагид из Чернобыля/качество Год"
+      },
+      {
+        "day": 21,
+        "description": "р. Шимон Шломо - отец р. Моше из Савран"
+      },
+      {
+        "day": 22,
+        "description": "р. Мордехай Шрага из Гусятина"
+      },
+      {
+        "day": 23,
+        "description": "День Спасения Адмора зц\"л"
+      },
+      {
+        "day": 24,
+        "description": null
+      },
+      {
+        "day": 25,
+        "description": "р. Хаим из Косова - Торас Хаим"
+      },
+      {
+        "day": 26,
+        "description": "р. Шломо из Звиль/ р. Мордехай Йосеф из Златополи"
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": "Пророк Шмуель/Качество Малхус"
+      },
+      {
+        "day": 29,
+        "description": "Качество Малхус/ р. Меир из Премышлян/ Эрев Рош Ходеш"
+      }
+    ]
+  },
+  "sivan": {
+    "name": "Сиван",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш / качество Малхут"
+      },
+      {
+        "day": 2,
+        "description": "р. Исроель из Вижниц - Агават Исроель р. Хаим Элозар из Мункач - Минхас Элозар/ качество Малхут"
+      },
+      {
+        "day": 3,
+        "description": "р. Яаков Шимшон из Шепитовки/качество Малхут"
+      },
+      {
+        "day": 4,
+        "description": "качество Малхут"
+      },
+      {
+        "day": 5,
+        "description": "р. Вольф из Житомира/ качество Малхут"
+      },
+      {
+        "day": 6,
+        "description": "Швуос/р. Исроель Баал Шем Тов/ р. Авроом Мордехай из Гур - Имрей Эмес"
+      },
+      {
+        "day": 7,
+        "description": "Исру хаг"
+      },
+      {
+        "day": 8,
+        "description": "Дни восполнения"
+      },
+      {
+        "day": 9,
+        "description": "р. Ицхак Айзик из Зидичева/ Дни восполнения"
+      },
+      {
+        "day": 10,
+        "description": "Дни восполнения"
+      },
+      {
+        "day": 11,
+        "description": "Дни восполнения"
+      },
+      {
+        "day": 12,
+        "description": "Дни восполнения"
+      },
+      {
+        "day": 13,
+        "description": "Обычай"
+      },
+      {
+        "day": 14,
+        "description": "Обычай"
+      },
+      {
+        "day": 15,
+        "description": "Обычай"
+      },
+      {
+        "day": 16,
+        "description": "р. Мордехай Менахем Мендел из Ворки/ Обычай"
+      },
+      {
+        "day": 17,
+        "description": "р. Аарон из Кардина(Адмор Азакен) - Бейс Аарон"
+      },
+      {
+        "day": 18,
+        "description": "р. Исосхор Бер из Раджиц"
+      },
+      {
+        "day": 19,
+        "description": null
+      },
+      {
+        "day": 20,
+        "description": "р. Зеев Бер Йоханан из Рахмастривки"
+      },
+      {
+        "day": 21,
+        "description": null
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": "День отсылания писем спасения во время Пуримских событий"
+      },
+      {
+        "day": 24,
+        "description": "р. Яаков Ицхак из Блендов/ р. Меир Йехиель из Могилиницы"
+      },
+      {
+        "day": 25,
+        "description": null
+      },
+      {
+        "day": 26,
+        "description": null
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": null
+      },
+      {
+        "day": 29,
+        "description": "МИНХА перед Рош Ходеш"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш"
+      }
+    ]
+  },
+  "tamuz": {
+    "name": "Тамуз",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш / р. Клонимус Калман из Кракова - Меор Вешемеш"
+      },
+      {
+        "day": 2,
+        "description": "р. Нахман из Городонка(Ученик Баал Шем Това) р. Авроом Амагид из Триска"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "р. Пинхас из Франкфурта - Баал Афлоо"
+      },
+      {
+        "day": 5,
+        "description": null
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": "р. Симха Буним из Гура - Лев Симха"
+      },
+      {
+        "day": 8,
+        "description": "р. Мордехай II из Козмира"
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": null
+      },
+      {
+        "day": 11,
+        "description": "р. Цви Гирш из Зидичева - Атарат Цви"
+      },
+      {
+        "day": 12,
+        "description": null
+      },
+      {
+        "day": 13,
+        "description": "р. Мордехай из Кремениц"
+      },
+      {
+        "day": 14,
+        "description": null
+      },
+      {
+        "day": 15,
+        "description": "р.Хаим бен Атар - Ор Ахаим аКодош"
+      },
+      {
+        "day": 16,
+        "description": "р. Авроом Йегошуа Гешель из Копишниц"
+      },
+      {
+        "day": 17,
+        "description": null
+      },
+      {
+        "day": 18,
+        "description": "р. Яаков Арье из Радимин - Бикурей Авив"
+      },
+      {
+        "day": 19,
+        "description": null
+      },
+      {
+        "day": 20,
+        "description": "р. Шимон Шломо Малик"
+      },
+      {
+        "day": 21,
+        "description": "р. Авроом Матитьягу из Штефенешт - Яси"
+      },
+      {
+        "day": 22,
+        "description": "р. Шломо из Карлина"
+      },
+      {
+        "day": 23,
+        "description": "р. Моше Кордоверо - Томер Двора"
+      },
+      {
+        "day": 24,
+        "description": null
+      },
+      {
+        "day": 25,
+        "description": "р. Меир из Апты - Ор Лешамаим"
+      },
+      {
+        "day": 26,
+        "description": null
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": "р. Элозар из Леженска/ р. Моше Тейтельбоум - Исмах Моше"
+      },
+      {
+        "day": 29,
+        "description": "р. Шломо Ицхаки - РАШИ/ Эрев Рош Ходеш"
+      }
+    ]
+  },
+  "av": {
+    "name": "Ав",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш / Аарон Акоен - Коен Гадоль"
+      },
+      {
+        "day": 2,
+        "description": null
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "р. БенЦион из Бобов"
+      },
+      {
+        "day": 5,
+        "description": "р. Ицхак Луриа Ашкенази - Аризаль аКодош"
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": "ДР Адмора Азакена/р. Шолом Ноах из Слонима - Нетивос Шолом"
+      },
+      {
+        "day": 8,
+        "description": "МИНХА перед 9 Ава"
+      },
+      {
+        "day": 9,
+        "description": "р. Яаков Ицхак из Люблина - Хойзе из Люблиина"
+      },
+      {
+        "day": 10,
+        "description": null
+      },
+      {
+        "day": 11,
+        "description": "р. Аарон из Столин-Варшава"
+      },
+      {
+        "day": 12,
+        "description": null
+      },
+      {
+        "day": 13,
+        "description": null
+      },
+      {
+        "day": 14,
+        "description": "МИНХА Эрев 15 Ава"
+      },
+      {
+        "day": 15,
+        "description": "р. Ошер II из Столина"
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": "р. Шломо Хаим из Койдинов"
+      },
+      {
+        "day": 18,
+        "description": "р. Цви Арье из Златополи"
+      },
+      {
+        "day": 19,
+        "description": null
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": "р. Аарон из Бельза"
+      },
+      {
+        "day": 22,
+        "description": "р. Меир Агадоль из Премышлян"
+      },
+      {
+        "day": 23,
+        "description": null
+      },
+      {
+        "day": 24,
+        "description": null
+      },
+      {
+        "day": 25,
+        "description": null
+      },
+      {
+        "day": 26,
+        "description": "р. Шломо Хаим из Садигура"
+      },
+      {
+        "day": 27,
+        "description": "р. Нохум Бернов из Садигура"
+      },
+      {
+        "day": 28,
+        "description": "р. Йосеф Довид Малик"
+      },
+      {
+        "day": 29,
+        "description": "р. Авроом Дов из Рахмастривки/ Эрев Рош Ходеш"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш"
+      }
+    ]
+  },
+  "elul": {
+    "name": "Элул",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш"
+      },
+      {
+        "day": 2,
+        "description": null
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "р. Икутиель Йегуда из Сигет"
+      },
+      {
+        "day": 5,
+        "description": "р. Довид Цви Шломо из Лелова"
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": null
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": "р. Цодок Акоен из Люблина - При Цадик"
+      },
+      {
+        "day": 10,
+        "description": "р. Пинхас из Кориц"
+      },
+      {
+        "day": 11,
+        "description": "р. Авроом Яаков из Садигур"
+      },
+      {
+        "day": 12,
+        "description": "р. Симха Буним из Прешисхи/ р. Моше Эльяким Бриа из Кожниц - Беер Моше"
+      },
+      {
+        "day": 13,
+        "description": "р. Яаков Исроель из Черкасс/ р. Ирахмиель Моше из Кожниц"
+      },
+      {
+        "day": 14,
+        "description": null
+      },
+      {
+        "day": 15,
+        "description": null
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": null
+      },
+      {
+        "day": 18,
+        "description": "р. Йегуда Лива - Маараль из Праги"
+      },
+      {
+        "day": 19,
+        "description": null
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": null
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": "р. Ури из Стрелиск"
+      },
+      {
+        "day": 24,
+        "description": null
+      },
+      {
+        "day": 25,
+        "description": "р. Йехиель Михл Амагид из Злочева"
+      },
+      {
+        "day": 26,
+        "description": "р. Аарон из Койдинов"
+      },
+      {
+        "day": 27,
+        "description": "р. Шломо Рокеах из Бельз - Сар Шолом"
+      },
+      {
+        "day": 28,
+        "description": null
+      },
+      {
+        "day": 29,
+        "description": "р. Моше и р. Ошер из Столина/ Эрев Рош Ашана"
+      }
+    ]
+  },
+  "tishrei": {
+    "name": "Тишрей",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош ашана"
+      },
+      {
+        "day": 2,
+        "description": "Рош ашана р. Исроель из Столина (Франкфуртер)"
+      },
+      {
+        "day": 3,
+        "description": "Оычай"
+      },
+      {
+        "day": 4,
+        "description": "Обычай"
+      },
+      {
+        "day": 5,
+        "description": "Обычай"
+      },
+      {
+        "day": 6,
+        "description": "Обычай/Шполе Зейде"
+      },
+      {
+        "day": 7,
+        "description": "Обычай/рю Нохум из Комарно"
+      },
+      {
+        "day": 8,
+        "description": "Обычай/р. Ноах из Ляхович"
+      },
+      {
+        "day": 9,
+        "description": "Эрев Йом Кипур"
+      },
+      {
+        "day": 10,
+        "description": "Йом Кипур"
+      },
+      {
+        "day": 11,
+        "description": "Обычай"
+      },
+      {
+        "day": 12,
+        "description": "р. Авроом Ангел"
+      },
+      {
+        "day": 13,
+        "description": "Обычай"
+      },
+      {
+        "day": 14,
+        "description": "р. Исроель аМагид из Кожниц"
+      },
+      {
+        "day": 15,
+        "description": "Суккос"
+      },
+      {
+        "day": 16,
+        "description": "Суккос"
+      },
+      {
+        "day": 17,
+        "description": "Суккос"
+      },
+      {
+        "day": 18,
+        "description": "Суккос"
+      },
+      {
+        "day": 19,
+        "description": "Суккос"
+      },
+      {
+        "day": 20,
+        "description": "Суккос"
+      },
+      {
+        "day": 21,
+        "description": "Суккос"
+      },
+      {
+        "day": 22,
+        "description": "Шмини Ацерет"
+      },
+      {
+        "day": 23,
+        "description": "Симхас Тора"
+      },
+      {
+        "day": 24,
+        "description": "Толдос Яаков Йосеф из Полонное"
+      },
+      {
+        "day": 25,
+        "description": "р. Леви Ицхак из Бердичева"
+      },
+      {
+        "day": 26,
+        "description": "р. Ошер из Столина"
+      },
+      {
+        "day": 27,
+        "description": "Обычай"
+      },
+      {
+        "day": 28,
+        "description": "Обычай"
+      },
+      {
+        "day": 29,
+        "description": "Шимон аЦадик/ р. Менахем Мендел из Вижниц(Цемах цадик)"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш"
+      }
+    ]
+  },
+  "cheshvan": {
+    "name": "Хешван",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш"
+      },
+      {
+        "day": 2,
+        "description": null
+      },
+      {
+        "day": 3,
+        "description": "р. Исроель из Ружин"
+      },
+      {
+        "day": 4,
+        "description": "р. Клонимус Калман из Пясечно"
+      },
+      {
+        "day": 5,
+        "description": null
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": null
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": "р. Авроом Моше аГадоль из Пшеверск"
+      },
+      {
+        "day": 10,
+        "description": null
+      },
+      {
+        "day": 11,
+        "description": "р. Менахем Нохум из Чернобыля Меор Эйнаим"
+      },
+      {
+        "day": 12,
+        "description": "р. Зеев Вольф Кицес (Ученик Баал шем Това)"
+      },
+      {
+        "day": 13,
+        "description": null
+      },
+      {
+        "day": 14,
+        "description": "р. Авроом Элимелех из Карлин"
+      },
+      {
+        "day": 15,
+        "description": null
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": "р. Менахем Мендел из Косова Аават Шолом"
+      },
+      {
+        "day": 18,
+        "description": null
+      },
+      {
+        "day": 19,
+        "description": null
+      },
+      {
+        "day": 20,
+        "description": "р. Шолом из Каминка"
+      },
+      {
+        "day": 21,
+        "description": null
+      },
+      {
+        "day": 22,
+        "description": "р. Довид Шломо-Арвей Нахаль"
+      },
+      {
+        "day": 23,
+        "description": null
+      },
+      {
+        "day": 24,
+        "description": "р. Гедалия Моше из Звиль"
+      },
+      {
+        "day": 25,
+        "description": null
+      },
+      {
+        "day": 26,
+        "description": null
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": null
+      },
+      {
+        "day": 29,
+        "description": "В МИНХУ перед Рош Ходеш"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш / р. Цви Гирш из Риманова (а если месяц неполный, то Йорцайт 29)"
+      }
+    ]
+  },
+  "kislev": {
+    "name": "Кислев",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш"
+      },
+      {
+        "day": 2,
+        "description": "р. Мешулам Файвиш из Забриз Аёшер Диврей Хаим"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": null
+      },
+      {
+        "day": 5,
+        "description": null
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": null
+      },
+      {
+        "day": 8,
+        "description": "р. Аарон из Чернобыля"
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": "день рождения Франкфуртера"
+      },
+      {
+        "day": 11,
+        "description": null
+      },
+      {
+        "day": 12,
+        "description": "р. Авром Дов из Овруча Абат Аин"
+      },
+      {
+        "day": 13,
+        "description": "р. Исроель из Чортков"
+      },
+      {
+        "day": 14,
+        "description": "р. Менахем Нохум из Чипенешт"
+      },
+      {
+        "day": 15,
+        "description": "р. Довид из Сквира"
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": "()"
+      },
+      {
+        "day": 18,
+        "description": "р. Борух из Меджибуж"
+      },
+      {
+        "day": 19,
+        "description": "р. Дов Бер Магид из Межерич"
+      },
+      {
+        "day": 20,
+        "description": "р. Мешулам Файвиш изКремениц р. Йоханан из Рахмастривки(Второй)"
+      },
+      {
+        "day": 21,
+        "description": "р. Йоханан из Столин-Карлин"
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": "р. Элимелех из Гродзиск"
+      },
+      {
+        "day": 24,
+        "description": "в МИНХУ перед Ханукой"
+      },
+      {
+        "day": 25,
+        "description": "Ханука р. Йоханан из Тольно"
+      },
+      {
+        "day": 26,
+        "description": "Ханука"
+      },
+      {
+        "day": 27,
+        "description": "Ханука р. Хаим из Черновиц - Беер Маим Хаим"
+      },
+      {
+        "day": 28,
+        "description": "Ханука"
+      },
+      {
+        "day": 29,
+        "description": "Ханука р. Исроель из Гусятина Эрев Рош Ходеш"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш и Ханука"
+      }
+    ]
+  },
+  "teves": {
+    "name": "Тевес",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш"
+      },
+      {
+        "day": 2,
+        "description": "Ханука\n(Ханука)"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": null
+      },
+      {
+        "day": 5,
+        "description": "р. Аарон из Титев(внук Баал Шем Това) р. Авроом Яаков (второй) из Садигур Абир Яаков"
+      },
+      {
+        "day": 6,
+        "description": "р. Йехезкель Шрага из Шиново"
+      },
+      {
+        "day": 7,
+        "description": "р. Цви сын Баал Шем Това р. Борух из Каминка"
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": null
+      },
+      {
+        "day": 11,
+        "description": "р. Довид из Златополи"
+      },
+      {
+        "day": 12,
+        "description": "р. Мойше из Пшеверск Ор Пней Мойше"
+      },
+      {
+        "day": 13,
+        "description": "р. Мойше из Лелова"
+      },
+      {
+        "day": 14,
+        "description": null
+      },
+      {
+        "day": 15,
+        "description": null
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": "р. Арье Лейб Лифшиц из Вишница Арье дебей Илой"
+      },
+      {
+        "day": 18,
+        "description": "р. Цви Элимелех из Динова Бней Исосхор"
+      },
+      {
+        "day": 19,
+        "description": null
+      },
+      {
+        "day": 20,
+        "description": "Рамбам"
+      },
+      {
+        "day": 21,
+        "description": "р. Исроель Дов из Виледник Шеерис Исроель"
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": null
+      },
+      {
+        "day": 24,
+        "description": "р. Шнеур Залман из Ляди Баал аТания р. Йосеф из Ямполи"
+      },
+      {
+        "day": 25,
+        "description": "р. Мойше Цви из Савран"
+      },
+      {
+        "day": 26,
+        "description": null
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": null
+      },
+      {
+        "day": 29,
+        "description": "р. Ирахмиель Исроель Ицхак из Алексанра Исмах Исроель Эрев Рош Ходеш"
+      }
+    ]
+  },
+  "shvat": {
+    "name": "Шват",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш"
+      },
+      {
+        "day": 2,
+        "description": "р. Мешулам Зуше из Аниполи. р. Симха Буним из Ворки"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "р. Мойше Йегуда Лейб из Сасов"
+      },
+      {
+        "day": 5,
+        "description": "р. Йегуда Арье Лейб из Гур Сфас Эмес"
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": "р. Довид из Лелова/ р. Носон Довид из Парциба"
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": "р. Шолом Шараби Рашаш/ р. Йосеф Ицхак из Любавич Раяц"
+      },
+      {
+        "day": 11,
+        "description": null
+      },
+      {
+        "day": 12,
+        "description": null
+      },
+      {
+        "day": 13,
+        "description": "р. Мордехай из Лехович"
+      },
+      {
+        "day": 14,
+        "description": "МИНХА Эрев Рош Ашана деревьев"
+      },
+      {
+        "day": 15,
+        "description": "Рош Ашана деревьев"
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": "р. Йехезкель из Козмира"
+      },
+      {
+        "day": 18,
+        "description": "р. Мойше из Людмира сын р. Шломо из Карлина"
+      },
+      {
+        "day": 19,
+        "description": "р. Шмуель мз Слонима Диарей Шмуель"
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": "р. Ицхак из Нашхиз"
+      },
+      {
+        "day": 22,
+        "description": "р. Менахем Мендл из Коцк"
+      },
+      {
+        "day": 23,
+        "description": "р. Йегошуа из Бельза"
+      },
+      {
+        "day": 24,
+        "description": null
+      },
+      {
+        "day": 25,
+        "description": null
+      },
+      {
+        "day": 26,
+        "description": null
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": "р. Нохум из Рахмастривки"
+      },
+      {
+        "day": 29,
+        "description": "МИНХАЭрев Рош Ходеш"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш"
+      }
+    ]
+  },
+  "adar": {
+    "name": "Адар",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш"
+      },
+      {
+        "day": 2,
+        "description": "р. Исроель из Гур / Бейс Исроель"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "р. Арье Лейб Шаргас из Ровно"
+      },
+      {
+        "day": 5,
+        "description": "р. Зеев Вольф из Черно-Остро / р. Мордехай Шломо из Боян"
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": "Мойше Рабейну / р. Ицхак Айзик из Калев"
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": "р. Йосеф Борух сын МОУШ Агутер Ид из Найштат"
+      },
+      {
+        "day": 11,
+        "description": "Обычай / Хидо /р. Авроом из Сохачев Авней Незер"
+      },
+      {
+        "day": 12,
+        "description": "Обычай"
+      },
+      {
+        "day": 13,
+        "description": "Обычай"
+      },
+      {
+        "day": 14,
+        "description": "Пурим"
+      },
+      {
+        "day": 15,
+        "description": "Пурим"
+      },
+      {
+        "day": 16,
+        "description": "Обычай / р. Элозар Менахем Мендел из Лелова"
+      },
+      {
+        "day": 17,
+        "description": "Обычай / р. Ицхак из Боян Пахад Ицхак"
+      },
+      {
+        "day": 18,
+        "description": null
+      },
+      {
+        "day": 19,
+        "description": "р. Довид из Динова Цемах Довид"
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": "р. Элимелех из Лиженска Ноам Элимелех"
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": "Обычай Милуим / р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим"
+      },
+      {
+        "day": 24,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 25,
+        "description": "Обычай Милуим / р. Авроом Гершон из Китова"
+      },
+      {
+        "day": 26,
+        "description": "Обычай Милуим / р. Элиезер Липа из Гемельник Орах Лецадик"
+      },
+      {
+        "day": 27,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 28,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 29,
+        "description": "Обычай Милуим / р. Шломо из Радомска Тиферес Шломо / Эрев Рош Ходеш"
+      }
+    ]
+  },
+  "adar1": {
+    "name": "Адар 1",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш / р. Борух из Горелиц"
+      },
+      {
+        "day": 2,
+        "description": "р. Исроель из Гур Бейс Исроель"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "(р. Лейб Шаргас из Ровно)"
+      },
+      {
+        "day": 5,
+        "description": "р. Зеев Вольф из Черно-Остро / р. Шломо Мордехай из Боян"
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": "Мойше Рабейну"
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": "р. Йосеф Борух бен МОУШ Анойтер Йуд из Найштат"
+      },
+      {
+        "day": 11,
+        "description": "Хидо / р. Авроом из Сохачев Авней Незер"
+      },
+      {
+        "day": 12,
+        "description": null
+      },
+      {
+        "day": 13,
+        "description": "МИНХАЭрев Пурим Котон"
+      },
+      {
+        "day": 14,
+        "description": "Пурим Котон"
+      },
+      {
+        "day": 15,
+        "description": "Пурим Котон"
+      },
+      {
+        "day": 16,
+        "description": null
+      },
+      {
+        "day": 17,
+        "description": "р. Ицхак из Боян Пахад Ицхак"
+      },
+      {
+        "day": 18,
+        "description": null
+      },
+      {
+        "day": 19,
+        "description": "р. Довид из Динова Ацемех Довид"
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": "р. Элимелех из Леженска Ноам Элимелех"
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": "р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим"
+      },
+      {
+        "day": 24,
+        "description": null
+      },
+      {
+        "day": 25,
+        "description": "р. Авроом Гершон из Китова"
+      },
+      {
+        "day": 26,
+        "description": null
+      },
+      {
+        "day": 27,
+        "description": null
+      },
+      {
+        "day": 28,
+        "description": null
+      },
+      {
+        "day": 29,
+        "description": "р. Шломо Акоен из Радомска Тиферес Шломо / Эрев Рош Ходеш"
+      },
+      {
+        "day": 30,
+        "description": "Рош Ходеш"
+      }
+    ]
+  },
+  "adar2": {
+    "name": "Адар 2",
+    "days": [
+      {
+        "day": 1,
+        "description": "Рош Ходеш / р. Борух из Горелиц"
+      },
+      {
+        "day": 2,
+        "description": "р. Исроель из Гур Бейс Исроель"
+      },
+      {
+        "day": 3,
+        "description": null
+      },
+      {
+        "day": 4,
+        "description": "(р. Лейб Шаргас из Ровно)"
+      },
+      {
+        "day": 5,
+        "description": "р. Зеев Вольф из Черно-Остро / р. Шломо Мордехай из Боян"
+      },
+      {
+        "day": 6,
+        "description": null
+      },
+      {
+        "day": 7,
+        "description": "Мойше Рабейну"
+      },
+      {
+        "day": 8,
+        "description": null
+      },
+      {
+        "day": 9,
+        "description": null
+      },
+      {
+        "day": 10,
+        "description": null
+      },
+      {
+        "day": 11,
+        "description": "Обычай"
+      },
+      {
+        "day": 12,
+        "description": "Обычай"
+      },
+      {
+        "day": 13,
+        "description": "Обычай"
+      },
+      {
+        "day": 14,
+        "description": "Пурим"
+      },
+      {
+        "day": 15,
+        "description": "Пурим"
+      },
+      {
+        "day": 16,
+        "description": "Обычай / р. Элозар Менахем Мендел из Лелова"
+      },
+      {
+        "day": 17,
+        "description": "Обычай / р. Ицхак из Боян Пахад Ицхак"
+      },
+      {
+        "day": 18,
+        "description": null
+      },
+      {
+        "day": 19,
+        "description": "р. Довид из Динова Ацемех Довид"
+      },
+      {
+        "day": 20,
+        "description": null
+      },
+      {
+        "day": 21,
+        "description": "р. Элимелех из Леженска Ноам Элимелех"
+      },
+      {
+        "day": 22,
+        "description": null
+      },
+      {
+        "day": 23,
+        "description": "Обычай Милуим / р. Хаим Хайкл из Амдор / р. Ицхак Меир из Гур Хидушей аРим"
+      },
+      {
+        "day": 24,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 25,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 26,
+        "description": "Обычай Милуим / р. Элиезер Липа из Хмельник Аорех лецадик"
+      },
+      {
+        "day": 27,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 28,
+        "description": "Обычай Милуим"
+      },
+      {
+        "day": 29,
+        "description": "Обычай Милуим / р. Шломо Акоен из Радомска Тиферес Шломо / Эрев Рош Ходеш"
+      }
+    ]
+  }
+}

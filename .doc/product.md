@@ -26,7 +26,7 @@ The first version is a reviewable frontend prototype with three pages:
 
 - Present a list of dates organized by Jewish month.
 - Make the Jewish month grouping easy to scan and navigate.
-- Do not invent names, dates, Hebrew calendar conversions, or memorial entries. Use neutral empty states or clearly labeled examples until approved data is supplied.
+- Use the supplied static month and day notes. Do not treat them as personal yahrzeit submissions or calculate calendar conversions.
 - Initial scope is a list. Personal submissions, reminders, search, date conversion, and calendar export are not included unless agreed later.
 
 ### Contact

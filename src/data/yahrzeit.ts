@@ -1,8 +1,16 @@
-export type YahrzeitMonth = {
-  name: string
-  transliteration: string
-  count: number
+import calendarDays from './hebrewCalendarDays.json'
+
+export type HebrewCalendarDay = {
+  day: number
+  description: string | null
 }
 
-// Month labels and date convention must be approved before memorial data is added.
-export const yahrzeitMonths: YahrzeitMonth[] = []
+export type YahrzeitMonth = {
+  key: string
+  name: string
+  days: HebrewCalendarDay[]
+}
+
+export const yahrzeitMonths: YahrzeitMonth[] = Object.entries(calendarDays).map(
+  ([key, month]) => ({ key, ...month }),
+)
