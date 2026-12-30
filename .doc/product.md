@@ -26,6 +26,7 @@ The first version is a reviewable frontend prototype with four pages:
 
 - Present a list of dates organized by Jewish month.
 - Make the Jewish month grouping easy to scan and navigate.
+- Keep one month expanded at a time. The month bar stretches edge-to-edge when sticky, hides on mobile while scrolling down, and returns while scrolling up; the mobile Today button stays fixed at the bottom right.
 - Use the supplied static month and day notes. Do not treat them as personal yahrzeit submissions or calculate calendar conversions.
 - On entry, open the current Tiberias sunset-aware Hebrew month, highlight today's day, and scroll it into view.
 - Initial scope is a list. Personal submissions, reminders, search, date conversion, and calendar export are not included unless agreed later.

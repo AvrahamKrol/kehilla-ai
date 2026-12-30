@@ -81,6 +81,106 @@
   box-shadow: 0 3px 12px #40311a12;
 }
 
+.month-card {
+  scroll-margin-block-start: 145px;
+}
+
+.month-navigation-shell {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  margin-inline: 0;
+  margin-bottom: 18px;
+  padding: 10px 12px 9px;
+  border: 1px solid #e5e0d6;
+  background: #fbfaf7f2;
+  box-shadow: 0 4px 14px #2c30200d;
+  backdrop-filter: blur(10px);
+  transition: transform .22s ease;
+}
+
+.month-navigation-shell.is-stuck {
+  width: calc(100% + 88px);
+  margin-inline: -44px;
+  padding-inline: 56px;
+  border-inline: 0;
+  border-block: 1px solid #e5e0d6;
+}
+
+.month-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+}
+
+.month-navigation>div:first-child {
+  display: flex;
+  gap: 1rem;
+}
+
+.month-navigation-button {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 7px 12px;
+  color: #46554e;
+  border: 1px solid #e5e0d6;
+  border-radius: 20px;
+  background: #fffefa;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.month-navigation-button:hover,
+.month-navigation-button.is-active {
+  color: #fffefa;
+  border-color: #315047;
+  background: #315047;
+}
+
+.month-navigation-button:focus-visible,
+.today-navigation-button:focus-visible {
+  outline: 2px solid #927146;
+  outline-offset: 2px;
+}
+
+.today-navigation {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 8px;
+}
+
+.today-navigation-mobile {
+  display: none;
+}
+
+.today-navigation-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 13px;
+  color: #fffefa;
+  border: 0;
+  border-radius: 20px;
+  background: #927146;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.today-navigation-button strong {
+  font-weight: 700;
+}
+
+.today-navigation-button:hover {
+  background: #735a38;
+}
+
 .month-list {
   display: grid;
   gap: 12px;
@@ -148,7 +248,7 @@ summary.month-title:focus-visible {
   gap: 12px;
   padding: 12px 22px;
   border-bottom: 1px solid #ebe7df;
-  scroll-margin-block: 6rem;
+  scroll-margin-block: 10rem;
 }
 
 .hebrew-day-row.is-current-day {
@@ -274,6 +374,29 @@ summary.month-title:focus-visible {
 }
 
 @media (max-width: 760px) {
+  .month-navigation-shell.is-stuck.is-hidden {
+    transform: translateY(calc(-100% - 8px));
+  }
+
+  .today-navigation-desktop {
+    display: none;
+  }
+
+  .today-navigation-mobile {
+    position: fixed;
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    z-index: 30;
+    display: flex;
+    padding: 0;
+  }
+
+  .today-navigation-mobile .today-navigation-button {
+    min-height: 48px;
+    padding-inline: 18px;
+    box-shadow: 0 4px 16px #17221d33;
+  }
+
   .page-wrap {
     padding-top: 21px;
     padding-bottom: 62px;
