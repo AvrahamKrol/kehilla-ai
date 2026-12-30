@@ -1,0 +1,121 @@
+.services-hero {
+  padding-bottom: 52px;
+}
+
+.services-section {
+  padding-top: 35px;
+  border-top: 1px solid #e6e1d8;
+}
+
+.services-section h2 {
+  margin: 0 0 22px;
+  color: #34332d;
+  font-size: 30px;
+  line-height: 1.25;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-card {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  color: inherit;
+  border: 1px solid #e5e0d6;
+  border-radius: 8px;
+  background: #fbfaf7;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  border-color: #c8ad8b;
+  box-shadow: 0 5px 16px #40311a12;
+}
+
+.service-card:focus-visible {
+  outline: 2px solid #927146;
+  outline-offset: 3px;
+}
+
+.service-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #e6e0d5;
+  transition: transform .2s ease-in;
+}
+
+.service-card:hover .service-card-image {
+  transform: scale(1.05);
+}
+
+.service-card-copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  padding: 9px 14px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.service-card-title {
+  color: #fffefa;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+}
+
+[dir='rtl'] .services-page {
+  font-family: var(--font-hebrew-sans);
+}
+
+[dir='rtl'] .services-page h1,
+[dir='rtl'] .services-page h2,
+[dir='rtl'] .services-page h3 {
+  font-family: var(--font-hebrew-serif);
+}
+
+[dir='rtl'] .services-page .back-link svg,
+[dir='rtl'] .services-page .page-bottom-link svg {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 760px) {
+  .services-section {
+    padding-top: 28px;
+  }
+
+  .services-section h2 {
+    font-size: 27px;
+  }
+
+  .services-list {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+    gap: 10px;
+  }
+
+  .service-card-copy {
+    min-height: 62px;
+    padding: 12px 14px;
+  }
+
+  .service-card-title {
+    font-size: 17px;
+  }
+}

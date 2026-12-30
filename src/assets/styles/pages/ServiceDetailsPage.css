@@ -1,0 +1,149 @@
+.service-details-page {
+  max-width: 1120px;
+}
+
+.service-breadcrumbs {
+  color: #817e74;
+  font-size: 13px;
+}
+
+.service-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-breadcrumbs li + li::before {
+  content: '/';
+  margin-inline: 9px;
+  color: #b1a99c;
+}
+
+.service-breadcrumbs a:hover {
+  color: #315047;
+}
+
+.service-breadcrumbs [aria-current='page'] {
+  color: #34332d;
+}
+
+.service-detail-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr);
+  align-items: start;
+  gap: clamp(24px, 5vw, 70px);
+  padding-block: 40px 52px;
+}
+
+.service-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.service-detail-title h1 {
+  color: #263833;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.12;
+}
+
+.service-detail-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e6e0d5;
+}
+
+.service-description {
+  min-height: 150px;
+}
+
+.service-description h2 {
+  margin: 0 0 10px;
+  color: #bc8a62;
+  font-size: 26px;
+  line-height: 3;
+}
+
+.service-description h3 {
+  margin: 18px 0 8px;
+  color: #34332d;
+  font-size: 22px;
+  line-height: 2.6;
+}
+
+.service-description p {
+  margin: 0 0 15px;
+  color: #55574f;
+  font-size: 18px;
+  line-height: 2.2;
+}
+
+.service-request-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 12px 20px;
+  color: #fff;
+  background: #315047;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: start;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.service-request-trigger:hover {
+  background: #253d36;
+  transform: translateY(-1px);
+}
+
+.service-request-trigger:focus-visible {
+  outline: 2px solid #927146;
+  outline-offset: 3px;
+}
+
+.service-request-panel {
+  margin-top: 24px;
+}
+
+[dir='rtl'] .service-details-page {
+  font-family: var(--font-hebrew-sans);
+}
+
+[dir='rtl'] .service-details-page h1,
+[dir='rtl'] .service-details-page h2 {
+  font-family: var(--font-hebrew-serif);
+}
+
+[dir='rtl'] .service-details-page .service-request-trigger svg {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 760px) {
+  .service-detail-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-detail-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .service-detail-title h1 {
+    margin-top: 12px;
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  .service-description h2 {
+    font-size: 22px;
+  }
+
+  .service-request-trigger {
+    width: 100%;
+  }
+}

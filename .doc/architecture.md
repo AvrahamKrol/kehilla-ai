@@ -4,7 +4,7 @@
 
 - Build the first reviewable website prototype in this folder.
 - Use React and Tailwind CSS as requested.
-- Keep the first version small: Home, Yahrzeit, and Contact.
+- Keep the first version small: Home, Yahrzeit, Services, and Contact.
 - Keep content separate from page layout so approved community details can be added without rewriting the UI.
 - Avoid a backend until the community confirms that members need to submit or manage data online.
 
@@ -80,6 +80,8 @@ This is a proposal, not an implementation. `data/` holds typed prototype content
 
 - `/` — Home.
 - `/yahrzeit` — Yahrzeit list grouped by Jewish month.
+- `/services` — Community service list in Russian and Hebrew.
+- `/services/:serviceId` — Service details and the shared service request form.
 - `/contact` — Contact details and approved location information.
 
 ## Content model direction
@@ -93,7 +95,7 @@ This is a proposal, not an implementation. `data/` holds typed prototype content
 
 - Use semantic landmarks, keyboard-accessible navigation, clear focus indicators, and sufficient contrast.
 - Design for narrow phone widths first, then expand for desktop.
-- Use Russian (`ru`) and left-to-right direction by default. Home and Yahrzeit can switch to Hebrew (`he`) and right-to-left; Contact remains Russian.
+- Use Russian (`ru`) and left-to-right direction by default. Home, Yahrzeit, and Services can switch to Hebrew (`he`) and right-to-left; Contact remains Russian.
 
 ## Deferred decisions
 

@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import type { HomePageCopy } from '../../data/homePageCopy'
+import { imageUrl } from '../../helper/utils'
 
 type Props = {
   text: HomePageCopy
@@ -11,7 +12,7 @@ export function HomeHero({ text, calendar }: Props) {
     <section className="home-hero content-width" aria-labelledby="home-title">
       <img
         className="home-hero-image"
-        src={`${import.meta.env.BASE_URL}images/hero-kineret.jpg`}
+        src={`${imageUrl('hero-kineret.jpg')}`}
         alt=""
       />
       <div className="home-hero-shade" aria-hidden="true" />

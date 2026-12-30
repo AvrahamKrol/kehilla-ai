@@ -1,0 +1,124 @@
+.service-request-form {
+  padding: clamp(20px, 4vw, 34px);
+  border: 1px solid #e1dbd0;
+  background: #fbfaf7;
+}
+
+.service-request-form h2 {
+  margin: 0 0 20px;
+  color: #34332d;
+  font-size: 26px;
+}
+
+.service-request-selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 13px 15px;
+  background: #f0ede6;
+}
+
+.service-request-selected span {
+  color: #79766c;
+  font-size: 13px;
+}
+
+.service-request-selected strong {
+  color: #34332d;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.service-request-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.service-request-fields label {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  color: #55574f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.service-request-fields input,
+.service-request-fields textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: #34332d;
+  border: 1px solid #d9d3c8;
+  border-radius: 2px;
+  background: #fff;
+  font: inherit;
+  font-weight: 400;
+}
+
+.service-request-fields textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.service-request-fields input:focus-visible,
+.service-request-fields textarea:focus-visible {
+  outline: 2px solid #927146;
+  outline-offset: 1px;
+}
+
+.service-request-details {
+  grid-column: 1 / -1;
+}
+
+.service-request-submit {
+  min-height: 46px;
+  margin-top: 18px;
+  padding: 0 20px;
+  color: #fff;
+  background: #315047;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: .56;
+  cursor: not-allowed;
+}
+
+.service-request-pending {
+  margin: 12px 0 0;
+  color: #79766c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+[dir='rtl'] .service-request-form {
+  font-family: var(--font-hebrew-sans);
+}
+
+[dir='rtl'] .service-request-form h2 {
+  font-family: var(--font-hebrew-serif);
+}
+
+@media (max-width: 600px) {
+  .service-request-fields {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .service-request-details {
+    grid-column: auto;
+  }
+
+  .service-request-selected {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .service-request-submit {
+    width: 100%;
+  }
+}

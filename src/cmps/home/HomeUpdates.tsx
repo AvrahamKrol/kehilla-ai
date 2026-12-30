@@ -1,6 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import type { HomePageCopy } from '../../data/homePageCopy'
+import { imageUrl } from '../../helper/utils'
 
 type Update = { kind: string; title: string; description: string; date: string }
 
@@ -25,8 +26,8 @@ export function HomeUpdates({
               <img
                 src={
                   index % 2 === 0
-                    ? `${import.meta.env.BASE_URL}images/open-book.jpg`
-                    : `${import.meta.env.BASE_URL}images/community-lecture.jpg`
+                    ? `${imageUrl('open-book.jpg')}`
+                    : `${imageUrl('community-lecture.jpg')}`
                 }
                 alt={index % 2 === 0 ? text.newsImageAlt : text.eventImageAlt}
               />
@@ -42,7 +43,7 @@ export function HomeUpdates({
         <article className="update-card update-card-note">
           <div className="update-art">
             <img
-              src={`${import.meta.env.BASE_URL}images/memorial-candle.jpg`}
+              src={`${imageUrl('memorial-candle.jpg')}`}
               alt={text.memorialImageAlt}
             />
           </div>

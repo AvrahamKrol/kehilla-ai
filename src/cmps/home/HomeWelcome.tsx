@@ -1,15 +1,13 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import type { HomePageCopy } from '../../data/homePageCopy'
+import { imageUrl } from '../../helper/utils'
 
 export function HomeWelcome({ text }: { text: HomePageCopy }) {
   return (
     <section className="home-welcome content-width" id="about">
       <div className="welcome-landscape" aria-hidden="true">
-        <img
-          src={`${import.meta.env.BASE_URL}images/tiberias-landscape.jpg`}
-          alt=""
-        />
+        <img src={`${imageUrl('tiberias-landscape.jpg')}`} alt="" />
       </div>
       <div className="welcome-copy">
         <span className="home-section-overline">{text.welcomeOverline}</span>

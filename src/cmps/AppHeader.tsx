@@ -21,11 +21,13 @@ export function AppHeader({
     ? [
         { to: '/', label: 'ראשי', end: true },
         { to: '/yahrzeit', label: 'תאריכי זיכרון' },
+        { to: '/services', label: 'שירותים' },
         { to: '/contact', label: 'יצירת קשר' },
       ]
     : [
         { to: '/', label: 'Главная', end: true },
         { to: '/yahrzeit', label: 'Памятные даты' },
+        { to: '/services', label: 'Услуги' },
         { to: '/contact', label: 'Контакты' },
       ]
 

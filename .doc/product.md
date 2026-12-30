@@ -11,7 +11,7 @@ Create a clear, welcoming website for a small Haredi Jewish community from Ukrai
 
 ## First version
 
-The first version is a reviewable frontend prototype with three pages:
+The first version is a reviewable frontend prototype with four pages:
 
 ### Home
 
@@ -35,11 +35,19 @@ The first version is a reviewable frontend prototype with three pages:
 - Show confirmed contact methods and any approved location or visit information.
 - Until supplied, show clear placeholders rather than fictional contact details or addresses.
 
+### Services
+
+- List the community services supplied by the user in Russian and Hebrew.
+- Give every service an image card and a detail page with room for an approved description.
+- Use one shared request form with name, phone, city, and additional information fields.
+- Do not display pricing until the community provides pricing details.
+- Do not enable submission until the community confirms where requests should be delivered.
+
 ## Language and direction
 
 - Russian is the default interface language.
-- The Home and Yahrzeit pages have Hebrew versions with a language toggle and right-to-left layout.
-- Contact remains Russian for now. The language toggle is available on Home and Yahrzeit.
+- The Home, Yahrzeit, and Services pages have Hebrew versions with a language toggle and right-to-left layout.
+- Contact remains Russian for now. The language toggle is available on Home, Yahrzeit, and Services.
 - Ukrainian is not included in the first version unless requested.
 
 ## Design direction
@@ -58,7 +66,7 @@ Use a calm, warm, respectful visual style suitable for a community site. Priorit
 These are needed before replacing placeholders with real content:
 
 - Official community name and the wording of its introduction.
-- Which services should be listed and the approved descriptions/schedules.
+- Approved service descriptions, availability, and pricing details.
 - Approved news and event items, dates, and who maintains them.
 - Yahrzeit entry format (for example, name plus Hebrew date), data source, and whether the list is public.
 - Contact details and any approved location information.

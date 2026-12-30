@@ -13,6 +13,9 @@
 @import './cmps/home/HomeWelcome.css';
 @import './pages/InnerPages.css';
 @import './pages/ContactPage.css';
+@import './pages/ServicesPage.css';
+@import './pages/ServiceDetailsPage.css';
+@import './cmps/services/ServiceRequestForm.css';
 
 @tailwind base;
 

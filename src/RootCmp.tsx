@@ -4,17 +4,21 @@ import { AppFooter } from './cmps/AppFooter'
 import { AppHeader, type SiteLanguage } from './cmps/AppHeader'
 import { ContactPage } from './pages/ContactPage'
 import { HomePage } from './pages/HomePage'
+import { ServicesPage } from './pages/ServicesPage'
+import { ServiceDetailsPage } from './pages/ServiceDetailsPage'
 import { YahrzeitPage } from './pages/YahrzeitPage'
 
 export default function RootCmp() {
   const location = useLocation()
   const [language, setLanguage] = useState<SiteLanguage>('ru')
+  const isServicesRoute = location.pathname.startsWith('/services')
   const direction = language === 'he' ? 'rtl' : 'ltr'
 
   useEffect(() => {
     if (
       location.pathname !== '/' &&
       location.pathname !== '/yahrzeit' &&
+      !isServicesRoute &&
       language !== 'ru'
     ) {
       setLanguage('ru')
@@ -32,7 +36,9 @@ export default function RootCmp() {
         language={language}
         onLanguageChange={setLanguage}
         showLanguageSwitch={
-          location.pathname === '/' || location.pathname === '/yahrzeit'
+          location.pathname === '/' ||
+          location.pathname === '/yahrzeit' ||
+          isServicesRoute
         }
       />
       <main id="main-content" className="main-content">
@@ -41,6 +47,14 @@ export default function RootCmp() {
           <Route
             path="/yahrzeit"
             element={<YahrzeitPage language={language} />}
+          />
+          <Route
+            path="/services"
+            element={<ServicesPage language={language} />}
+          />
+          <Route
+            path="/services/:serviceId"
+            element={<ServiceDetailsPage language={language} />}
           />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<HomePage language={language} />} />
