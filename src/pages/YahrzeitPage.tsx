@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, CalendarDays } from 'lucide-react'
+import { gematriya } from '@hebcal/hdate'
 import { Link } from 'react-router-dom'
 import type { SiteLanguage } from '../cmps/AppHeader'
 import { yahrzeitMonths } from '../data/yahrzeit'
@@ -152,6 +153,9 @@ export function YahrzeitPage({ language }: { language: SiteLanguage }) {
       ? hebrewMonthNames[currentMonth.key]
       : currentMonth.name
     : ''
+  const currentDayLabel = isHebrew
+    ? gematriya(currentDate.day)
+    : currentDate.day
 
   const goToToday = () => {
     setOpenMonthKey(currentDate.monthKey)
@@ -195,52 +199,54 @@ export function YahrzeitPage({ language }: { language: SiteLanguage }) {
         <div
           className={`month-navigation-shell${isMonthNavigationSticky ? ' is-stuck' : ''}${isMonthNavigationHidden ? ' is-hidden' : ''}`}
         >
-          <nav className="month-navigation" aria-label={text.monthNavigation}>
-            <div>
-              {yahrzeitMonths.map((month) => {
-                const monthName = isHebrew
-                  ? hebrewMonthNames[month.key]
-                  : month.name
-                const isOpen = openMonthKey === month.key
+          <div className="month-navigation-row">
+            <nav className="month-navigation" aria-label={text.monthNavigation}>
+              <div>
+                {yahrzeitMonths.map((month) => {
+                  const monthName = isHebrew
+                    ? hebrewMonthNames[month.key]
+                    : month.name
+                  const isOpen = openMonthKey === month.key
 
-                return (
-                  <button
-                    className={
-                      isOpen
-                        ? 'month-navigation-button is-active'
-                        : 'month-navigation-button'
-                    }
-                    type="button"
-                    key={month.key}
-                    aria-pressed={isOpen}
-                    onClick={() => {
-                      setOpenMonthKey(month.key)
-                      setScrollToToday(false)
-                      setNavigationRequest((request) => request + 1)
-                    }}
-                  >
-                    {monthName}
-                  </button>
-                )
-              })}
+                  return (
+                    <button
+                      className={
+                        isOpen
+                          ? 'month-navigation-button is-active'
+                          : 'month-navigation-button'
+                      }
+                      type="button"
+                      key={month.key}
+                      aria-pressed={isOpen}
+                      onClick={() => {
+                        setOpenMonthKey(month.key)
+                        setScrollToToday(false)
+                        setNavigationRequest((request) => request + 1)
+                      }}
+                    >
+                      {monthName}
+                    </button>
+                  )
+                })}
+              </div>
+            </nav>
+            <div className="today-navigation today-navigation-desktop">
+              <button
+                className="today-navigation-button"
+                type="button"
+                aria-label={`${text.todayButton}: ${currentDayLabel} ${currentMonthName}`}
+                onClick={goToToday}
+              >
+                <span>{text.todayButton}</span>
+              </button>
             </div>
-          </nav>
-          <div className="today-navigation today-navigation-desktop">
-            <button
-              className="today-navigation-button"
-              type="button"
-              aria-label={`${text.todayButton}: ${currentDate.day} ${currentMonthName}`}
-              onClick={goToToday}
-            >
-              <span>{text.todayButton}</span>
-            </button>
           </div>
         </div>
         <div className="today-navigation today-navigation-mobile">
           <button
             className="today-navigation-button"
             type="button"
-            aria-label={`${text.todayButton}: ${currentDate.day} ${currentMonthName}`}
+            aria-label={`${text.todayButton}: ${currentDayLabel} ${currentMonthName}`}
             onClick={goToToday}
           >
             <span>{text.todayButton}</span>
@@ -301,7 +307,9 @@ export function YahrzeitPage({ language }: { language: SiteLanguage }) {
                         : undefined
                     }
                   >
-                    <span className="hebrew-day-number">{dayNote.day}</span>
+                    <span className="hebrew-day-number">
+                      {isHebrew ? gematriya(dayNote.day) : dayNote.day}
+                    </span>
                     <p dir="auto">
                       {month.key === currentDate.monthKey &&
                         dayNote.day === currentDate.day && (
